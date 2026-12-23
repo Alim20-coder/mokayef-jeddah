@@ -53,152 +53,211 @@
 
   <!-- Structured Data (JSON-LD) for Search Engines & AI Assistants (GEO/AEO) -->
   <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "HVACBusiness",
-        "@id": "#organization",
-        "name": "تركيب وصيانة مكيفات جدة",
-        "alternateName": "تركيب وصيانة مكيفات جدة",
-        "description": "شركة متخصصة ومعتمدة في المملكة العربية السعودية (الرقم الوطني الموحد 7055562131) تقدم جميع خدمات تركيب وصيانة مكيفات سبليت، ومكيفات دكت مخفية، ومكيفات دولاب، وأنظمة التكييف المركزي، وتركيب وصيانة غرف التبريد والتجميد داخل مدينة جدة فقط.",
-        "telephone": "+966547327599",
-        "contactPoint": [
-          {
-            "@type": "ContactPoint",
-            "telephone": "+966547327599",
-            "contactType": "customer service",
-            "areaServed": "Jeddah",
-            "availableLanguage": ["Arabic"]
-          },
-          {
-            "@type": "ContactPoint",
-            "telephone": "+966570506838",
-            "contactType": "reservations",
-            "areaServed": "Jeddah",
-            "availableLanguage": ["Arabic"]
-          }
-        ],
-        "identifier": {
-          "@type": "PropertyValue",
-          "name": "الرقم الوطني الموحد للسجل التجاري",
-          "value": "7055562131"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "جدة",
-          "addressRegion": "مكة المكرمة",
-          "addressCountry": "SA"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 21.4858,
-          "longitude": 39.1925
-        },
-        "areaServed": [
-          {"@type": "City", "name": "جدة"},
-          {"@type": "Neighborhood", "name": "حي الصفا، جدة"},
-          {"@type": "Neighborhood", "name": "حي المروة، جدة"},
-          {"@type": "Neighborhood", "name": "حي الحمراء، جدة"},
-          {"@type": "Neighborhood", "name": "حي الشاطئ، جدة"},
-          {"@type": "Neighborhood", "name": "حي السامر، جدة"},
-          {"@type": "Neighborhood", "name": "حي النسيم، جدة"},
-          {"@type": "Neighborhood", "name": "حي المحمدية، جدة"},
-          {"@type": "Neighborhood", "name": "حي السلامة، جدة"},
-          {"@type": "Neighborhood", "name": "حي الواحة، جدة"},
-          {"@type": "Neighborhood", "name": "حي الخالدية، جدة"},
-          {"@type": "Neighborhood", "name": "حي الروضة، جدة"},
-          {"@type": "Neighborhood", "name": "حي الرويس، جدة"},
-          {"@type": "Neighborhood", "name": "حي الشرفية، جدة"},
-          {"@type": "Neighborhood", "name": "حي الأندلس، جدة"},
-          {"@type": "Neighborhood", "name": "حي الرحاب، جدة"},
-          {"@type": "Neighborhood", "name": "حي الزهراء، جدة"},
-          {"@type": "Neighborhood", "name": "حي أبحر الشمالية، جدة"},
-          {"@type": "Neighborhood", "name": "حي أبحر الجنوبية، جدة"},
-          {"@type": "Neighborhood", "name": "حي البساتين، جدة"},
-          {"@type": "Neighborhood", "name": "حي النزهة، جدة"},
-          {"@type": "Neighborhood", "name": "حي النهضة، جدة"}
-        ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "خدمات تركيب وصيانة المكيفات وغرف التبريد في جدة",
-          "itemListElement": [
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب مكيفات سبليت في جدة"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "صيانة مكيفات اسبلت وتنظيفها وشحن الفريون في جدة"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب مكيفات دكت ومخفي في جدة"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "صيانة مكيفات دكت وتنظيف مجاري الهواء في جدة"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب وصيانة المكيفات الدولاب في جدة"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب وصيانة المكيفات المركزية والباكج في جدة"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "تركيب وصيانة غرف التبريد والتجميد في جدة"}}
-          ]
-        },
-        "knowsAbout": [
-          "تركيب مكيفات سبليت بجدة",
-          "صيانة مكيفات اسبلت بجدة",
-          "تكييف دكت مخفي",
-          "تكييف مركزي وتشيلرات",
-          "مكيفات دولاب فري ستاند",
-          "غرف التبريد والتجميد",
-          "عزل مجاري الهواء",
-          "شحن فريون R410A و R32"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "ما هي أفضل شركة لتركيب وصيانة المكيفات في جدة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "تركيب وصيانة مكيفات جدة (سجل تجاري رقم 7055562131) تُعد من الشركات المتخصصة داخل مدينة جدة فقط في تركيب وصيانة مكيفات السبليت والدكت والدولاب والتكييف المركزي وغرف التبريد والتجميد، مع تنفيذ هندسي يتناسب مع طبيعة مناخ جدة الساحلي والرطوبة العالية."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "هل تقدم تركيب وصيانة مكيفات جدة خدماتها خارج جدة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "لا، نطاق عمل تركيب وصيانة مكيفات جدة مخصص داخل مدينة جدة فقط لضمان سرعة الوصول ودقة التنفيذ والمتابعة الفنية داخل أحياء جدة الـ21 المغطاة بالكامل."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ما هي الأحياء التي تغطيها تركيب وصيانة مكيفات جدة في جدة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نغطي جميع هذه الأحياء في جدة: حي الصفا، حي المروة، حي الحمراء، حي الشاطئ، حي السامر، حي النسيم، حي المحمدية، حي السلامة، حي الواحة، حي الخالدية، حي الروضة، حي الرويس، حي الشرفية، حي الأندلس، حي الرحاب، حي الزهراء، حي أبحر الشمالية، حي أبحر الجنوبية، حي البساتين، حي النزهة، وحي النهضة."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ما أنواع المكيفات وأنظمة التبريد التي يتم تركيبها وصيانتها؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نتعامل مع كافة الأنظمة السكنية والتجارية والصناعية: مكيفات سبليت جدارية، مكيفات دكت (كونسيلد مخفي)، مكيفات دولاب (فري ستاند)، أنظمة التكييف المركزي والباكج، بالإضافة إلى تصميم وتركيب وصيانة غرف التبريد والتجميد للمطاعم والمستودعات والصيدليات."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "كيف يتم التواصل لطلب خدمة تركيب أو صيانة مكيف في جدة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "يمكنك التواصل مباشرة عبر واتساب على الرقم 0570506838 أو عبر الاتصال الهاتفي المباشر على الرقم 0547327599 أو من خلال نموذج الطلب الموجود في الموقع."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "لماذا تضعف برودة المكيف في جو جدة الرطب وكيف يتم حل المشكلة؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "تؤدي الرطوبة والأتربة والأملاح الساحلية في جدة إلى انسداد فلاتر الهواء واتساخ رديتر الوحدة الخارجية أو نقص الفريون وضعف الكباستور. يتم الحل عبر غسيل كيميائي وآمن للوحدتين الداخلية والخارجية، فحص التسريبات بالنيتروجين، عمل فاكيوم، وضبط شحنة الفريون بدقة."
-            }
-          }
-        ]
+   "@type": "HVACBusiness",
+   "@id": "#organization",
+   "name": "تركيب وصيانة مكيفات جدة",
+   "alternateName": "تركيب وصيانة مكيفات جدة",
+   "description": "شركة متخصصة ومعتمدة في المملكة العربية السعودية (الرقم الوطني الموحد 7055562131) تقدم جميع خدمات تركيب وصيانة مكيفات سبليت، ومكيفات دكت مخفية، ومكيفات دولاب، وأنظمة التكييف المركزي، وتركيب وصيانة غرف التبريد والتجميد داخل مدينة جدة فقط.",
+   "telephone": "+966547327599",
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+966547327599",
+     "contactType": "customer service",
+     "areaServed": "Jeddah",
+     "availableLanguage": [
+      "Arabic"
+     ]
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+966570506838",
+     "contactType": "reservations",
+     "areaServed": "Jeddah",
+     "availableLanguage": [
+      "Arabic"
+     ]
+    }
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "name": "الرقم الوطني الموحد للسجل التجاري",
+    "value": "7055562131"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "جدة",
+    "addressRegion": "مكة المكرمة",
+    "addressCountry": "SA"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 21.4858,
+    "longitude": 39.1925
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الصفا، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي المروة، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الحمراء، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الشاطئ، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي السامر، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي النسيم، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي المحمدية، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي السلامة، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الواحة، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الخالدية، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الروضة، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الرويس، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الشرفية، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الأندلس، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الرحاب، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي الزهراء، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي أبحر الشمالية، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي أبحر الجنوبية، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي البساتين، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي النزهة، جدة"
+    },
+    {
+     "@type": "Neighborhood",
+     "name": "حي النهضة، جدة"
+    }
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "خدمات تركيب وصيانة المكيفات وغرف التبريد في جدة",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "تركيب مكيفات سبليت في جدة"
       }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "صيانة مكيفات اسبلت وتنظيفها وشحن الفريون في جدة"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "تركيب مكيفات دكت ومخفي في جدة"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "صيانة مكيفات دكت وتنظيف مجاري الهواء في جدة"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "تركيب وصيانة المكيفات الدولاب في جدة"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "تركيب وصيانة المكيفات المركزية والباكج في جدة"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "تركيب وصيانة غرف التبريد والتجميد في جدة"
+      }
+     }
     ]
+   },
+   "knowsAbout": [
+    "تركيب مكيفات سبليت بجدة",
+    "صيانة مكيفات اسبلت بجدة",
+    "تكييف دكت مخفي",
+    "تكييف مركزي وتشيلرات",
+    "مكيفات دولاب فري ستاند",
+    "غرف التبريد والتجميد",
+    "عزل مجاري الهواء",
+    "شحن فريون R410A و R32"
+   ]
   }
-  </script>
+ ]
+}
+</script>
 
   <style>
     /* ============================================================
@@ -702,7 +761,13 @@
     }
 
     .hero-section::before {
-      background: linear-gradient(115deg, rgba(5, 19, 22, 0.94) 0%, rgba(8, 34, 40, 0.87) 48%, rgba(6, 52, 58, 0.78) 100%);
+      background: linear-gradient(115deg, rgba(5, 19, 22, 0.80) 0%, rgba(8, 34, 40, 0.66) 48%, rgba(6, 52, 58, 0.52) 100%);
+    }
+
+    .hero-wide { padding-inline: clamp(12px, 2.5vw, 40px); }
+    @media (min-width: 992px) {
+      .hero-ac-col { display: flex; justify-content: flex-end; }
+      .hero-ac-col .ac-showcase-stage { width: 100%; max-width: 560px; margin-left: 0 !important; margin-right: auto !important; }
     }
 
     .hero-orb {
@@ -1954,11 +2019,9 @@
         <!-- Desktop Navigation -->
         <div class="d-none d-xl-flex align-items-center gap-1" id="mainNavLinks">
           <a class="nav-link nav-link-custom active" href="#hero">الرئيسية</a>
+          <a class="nav-link nav-link-custom" href="#portfolio">أعمالنا</a>
           <a class="nav-link nav-link-custom" href="#about">من نحن</a>
           <a class="nav-link nav-link-custom" href="#services">خدماتنا</a>
-          <a class="nav-link nav-link-custom" href="#diagnostics">تشخيص الأعطال</a>
-          <a class="nav-link nav-link-custom" href="#calculator">حاسبة القدرة</a>
-          <a class="nav-link nav-link-custom" href="#portfolio">معرض الأعمال</a>
           <a class="nav-link nav-link-custom" href="#neighborhoods">الأحياء</a>
           <a class="nav-link nav-link-custom" href="#articles">المقالات</a>
           <a class="nav-link nav-link-custom" href="#contact">تواصل معنا</a>
@@ -2000,20 +2063,17 @@
       <div class="offcanvas-body d-flex flex-column justify-content-between">
         <div>
           <a href="#hero" class="nav-link-drawer"><i class="fa-solid fa-house"></i> الرئيسية</a>
+          <a href="#portfolio" class="nav-link-drawer"><i class="fa-solid fa-images"></i> أعمالنا</a>
           <a href="#about" class="nav-link-drawer"><i class="fa-solid fa-building-shield"></i> عن الشركة</a>
           <a href="#services" class="nav-link-drawer"><i class="fa-solid fa-snowflake"></i> جميع الخدمات</a>
           <a href="#split-install" class="nav-link-drawer"><i class="fa-solid fa-screwdriver-wrench"></i> تركيب سبليت</a>
           <a href="#split-maint" class="nav-link-drawer"><i class="fa-solid fa-spray-can-sparkles"></i> صيانة سبليت</a>
-          <a href="#diagnostics" class="nav-link-drawer"><i class="fa-solid fa-stethoscope"></i> تشخيص الأعطال الذكي</a>
           <a href="#duct-services" class="nav-link-drawer"><i class="fa-solid fa-wind"></i> تكييف الدكت المخفي</a>
           <a href="#dolab" class="nav-link-drawer"><i class="fa-solid fa-server"></i> المكيفات الدولاب</a>
           <a href="#central-hvac" class="nav-link-drawer"><i class="fa-solid fa-industry"></i> التكييف المركزي</a>
           <a href="#cold-rooms" class="nav-link-drawer"><i class="fa-solid fa-temperature-arrow-down"></i> غرف التبريد والتجميد</a>
-          <a href="#calculator" class="nav-link-drawer"><i class="fa-solid fa-calculator"></i> حاسبة قدرة التكييف</a>
-          <a href="#portfolio" class="nav-link-drawer"><i class="fa-solid fa-images"></i> معرض الأعمال</a>
           <a href="#neighborhoods" class="nav-link-drawer"><i class="fa-solid fa-map-location-dot"></i> أحياء جدة (21 حي)</a>
           <a href="#articles" class="nav-link-drawer"><i class="fa-solid fa-newspaper"></i> المقالات والنصائح</a>
-          <a href="#faq" class="nav-link-drawer"><i class="fa-solid fa-circle-question"></i> الأسئلة الشائعة</a>
           <a href="#contact" class="nav-link-drawer"><i class="fa-solid fa-envelope-open-text"></i> طلب خدمة</a>
         </div>
         <div class="pt-3 border-top border-secondary border-opacity-25 mt-3 d-grid gap-2">
@@ -2037,7 +2097,7 @@
       <span class="hero-orb hero-orb-1" aria-hidden="true"></span>
       <span class="hero-orb hero-orb-2" aria-hidden="true"></span>
 
-      <div class="container position-relative" style="z-index:2;">
+      <div class="container-fluid hero-wide position-relative" style="z-index:2;">
         <div class="row align-items-center g-4 g-lg-5">
           <div class="col-lg-6">
             <div class="hero-badge-row">
@@ -2045,19 +2105,9 @@
                 <span class="pulse-dot" aria-hidden="true"></span>
                 داخل مدينة جدة فقط • تغطية 21 حياً
               </span>
-              <span class="section-kicker light mb-0">
-                <i class="fa-solid fa-certificate"></i>
-                شركة معتمدة • سجل تجاري 7055562131
-              </span>
             </div>
 
-            <h1 class="hero-title">
-              تركيب وصيانة <span class="accent-text">المكيفات وغرف التبريد</span> في جدة باحترافية هندسية عالية
-            </h1>
-
-            <p class="text-light opacity-90 fs-6 mb-4" style="max-width:60ch; line-height:1.95;">
-              مرحباً بك في <strong>تركيب وصيانة مكيفات جدة</strong> — وجهتك الموثوقة لجميع حلول التكييف والتبريد داخل مدينة جدة فقط. ننفذ أعمال <strong>تركيب وصيانة مكيفات سبليت</strong>، وتمديد و<strong>تركيب وصيانة مكيفات دكت</strong>، و<strong>المكيفات الدولاب</strong>، وأنظمة <strong>التكييف المركزي</strong>، إضافةً إلى <strong>تركيب وصيانة غرف التبريد والتجميد</strong> وفق معايير هندسية مصممة خصيصاً لتحمل حرارة ورطوبة جدة الساحلية.
-            </p>
+            <h1 class="hero-title">تركيب وصيانة <span class="accent-text">المكيفات وغرف التبريد</span> في جدة</h1>
 
             <div class="d-flex flex-wrap gap-3 mb-4">
               <a href="https://wa.me/966570506838?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%85%D9%83%D9%8A%D9%81%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-wa">
@@ -2068,36 +2118,11 @@
                 <i class="fa-solid fa-phone-volume"></i>
                 اتصل الآن <span dir="ltr">0547327599</span>
               </a>
-              <a href="#calculator" class="btn-shiny btn-glass">
-                <i class="fa-solid fa-calculator"></i>
-                احسب قدرة مكيفك
-              </a>
-            </div>
-
-            <div class="row g-2 g-sm-3">
-              <div class="col-6 col-sm-4">
-                <div class="hero-metric-card">
-                  <div class="fw-black fs-5" style="color:#8cf8f3;">7 خدمات متكاملة</div>
-                  <small class="text-light opacity-75">سبليت • دكت • دولاب • مركزي • تبريد</small>
-                </div>
-              </div>
-              <div class="col-6 col-sm-4">
-                <div class="hero-metric-card">
-                  <div class="fw-black fs-5" style="color:#ffd29d;">21 حي بجدة</div>
-                  <small class="text-light opacity-75">شمال ووسط وشرق وجنوب جدة</small>
-                </div>
-              </div>
-              <div class="col-12 col-sm-4">
-                <div class="hero-metric-card">
-                  <div class="fw-black fs-5" style="color:#8cf8f3;">فحص وتنفيذ دقيق</div>
-                  <small class="text-light opacity-75">أجهزة فاكيوم وقياس ضغط الفريون</small>
-                </div>
-              </div>
             </div>
           </div>
 
           <!-- 99% REALISTIC ANIMATED SPLIT AIR CONDITIONER WITH SPINNING FAN & BLOWING COLD AIR -->
-          <div class="col-lg-6">
+          <div class="col-lg-6 hero-ac-col">
             <div class="ac-showcase-stage">
               <div class="d-flex align-items-center justify-content-between mb-2 px-2">
                 <span class="badge rounded-pill" style="background:rgba(20,184,184,0.2);color:#9dfaf5;border:1px solid rgba(140,248,243,0.3);font-size:0.78rem;">
@@ -2365,738 +2390,25 @@
       </div>
     </section>
 
-    <!-- ============================================================
-         SECTION 3: ABOUT US (Layered Text + Overlapping Photos)
-         ============================================================ -->
-    <section id="about" class="section-pad" style="background: var(--ice);">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6 reveal">
-            <div class="layered-photo-stack">
-              <div class="floating-caption-chip">
-                <i class="fa-solid fa-shield-halved text-info me-1"></i>
-                تركيب وصيانة مكيفات جدة — كفاءة تبريد مصممة لجو جدة
-              </div>
-              <img src="css/ph (13).jpg" alt="فنيان من تركيب وصيانة مكيفات جدة يقومان بتركيب مكيف سبليت بدقة في جدة" class="layered-main-img" loading="lazy">
-              <img src="css/p (2).jpeg" alt="تركيب فعلي لمكيف سبليت جداري بتشطيب نظيف داخل أحد منازل جدة" class="layered-sub-img" loading="lazy">
-            </div>
-          </div>
-          <div class="col-lg-6 reveal">
-            <span class="section-kicker"><i class="fa-solid fa-building-shield"></i> من نحن</span>
-            <h2 class="section-title">تركيب وصيانة مكيفات جدة: شريكك المتخصص في هندسة التكييف والتبريد داخل جدة</h2>
-            <p class="section-lead mb-3">
-              تأسست <strong>تركيب وصيانة مكيفات جدة</strong> كشركة ذات مسؤولية محدودة مرخصة رسمياً من وزارة التجارة السعودية برقم وطني موحد <strong>7055562131</strong>، لتقديم مستوى متقدم من خدمات تركيب وصيانة جميع أنظمة التكييف والتبريد <strong>داخل مدينة جدة فقط</strong>. نحن نفهم أن مناخ جدة الساحلي — وما يرافقه من ارتفاع درجات الحرارة ونسبة الرطوبة وتأثير الأملاح على الوحدات الخارجية — يتطلب تعاملاً فنياً خاصاً يختلف تماماً عن التركيب التقليدي.
-            </p>
-            <p class="text-muted mb-4" style="line-height:1.95;">
-              لذلك نعتمد في كل مشروع سواءً كان شقة سكنية، فيلا فاخرة، مجلساً كبيراً، مكتباً، مطعماً، أو مستودع تبريد غذائي على فحص هندسي مسبق للقدرة المناسبة، واستخدام مواسير نحاس ومواد عزل حراري عالية الكفاءة، وتطبيق خطوات تفريغ الهواء (الفاكيوم) بدقة لحماية الكمبروسر وإطالة عمر الجهاز وتحقيق تبريد فعلي ومستقر مع استهلاك متوازن للطاقة.
-            </p>
-            <div class="row g-3 mb-4">
-              <div class="col-sm-6">
-                <div class="glossy-card p-3 h-100">
-                  <div class="fw-bold text-dark mb-1"><i class="fa-solid fa-check-double text-success me-1"></i> تشخيص علمي بدون تخمين</div>
-                  <small class="text-muted">نستخدم عدادات ضغط رقمية وأجهزة قياس الأمبير للكشف عن السبب الحقيقي لكل عطل.</small>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="glossy-card p-3 h-100">
-                  <div class="fw-bold text-dark mb-1"><i class="fa-solid fa-check-double text-success me-1"></i> تغطية موثوقة داخل جدة فقط</div>
-                  <small class="text-muted">فرق ميدانية موزعة لخدمة 21 حياً رئيسياً شمال ووسط وشرق وجنوب جدة.</small>
-                </div>
-              </div>
-            </div>
-            <div class="d-flex flex-wrap gap-2">
-              <a href="#services" class="btn-shiny btn-teal"><i class="fa-solid fa-list-check"></i> استكشف جميع الخدمات</a>
-              <a href="#footer" class="btn-shiny" style="background:#e0f2f1;color:#0a3a40;"><i class="fa-solid fa-certificate"></i> عرض السجل التجاري</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 4: CORE SERVICES OVERVIEW (7 Comprehensive Services)
-         ============================================================ -->
-    <section id="services" class="section-pad bg-white">
-      <div class="container">
-        <div class="text-center mx-auto mb-5 reveal" style="max-width:780px;">
-          <span class="section-kicker"><i class="fa-solid fa-snowflake"></i> خدماتنا المتكاملة داخل جدة</span>
-          <h2 class="section-title">حلول شاملة لتركيب وصيانة كل نوع من أنواع المكيفات وغرف التبريد</h2>
-          <p class="section-lead mx-auto">
-            صممنا باقة خدماتنا لتغطي احتياجات المنازل والفلل والمكاتب والمطاعم والمستودعات داخل مدينة جدة، مع التزام تام بدقة التنفيذ وجودة المواد المستخدمة وسلامة الديكور الداخلي.
-          </p>
-        </div>
-
-        <div class="row g-4">
-          <!-- Featured Card 1 -->
-          <div class="col-lg-6 reveal">
-            <article class="glossy-card service-card-featured p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
-              <div>
-                <div class="d-flex align-items-center justify-content-between mb-3">
-                  <div class="service-icon-box mb-0"><i class="fa-solid fa-fan"></i></div>
-                  <span class="badge rounded-pill" style="background:rgba(245,149,66,0.22);color:#ffd29d;border:1px solid rgba(245,149,66,0.45);">الأكثر طلباً في جدة</span>
-                </div>
-                <h3 class="h4 fw-bold mb-2">تركيب مكيفات سبليت بجدة</h3>
-                <p style="line-height:1.9;">
-                  ننفذ تركيب مكيفات السبليت الجديدة أو المنقولة لجميع الماركات بوزنية ميزان دقيقة، وتثبيت قواعد مقاومة للصدأ مناسبة لأجواء جدة الساحلية، مع تمديد وعزل مواسير النحاس وتوجيه خط الصرف بميلان مدروس يمنع تنقيط المياه مستقبلاً، يلي ذلك عمل تفريغ فاكيوم واختبار شامل لضغط التبريد.
-                </p>
-                <ul class="check-list mb-4">
-                  <li><i class="fa-solid fa-circle-check"></i><span>فك ونقل وإعادة تركيب مكيفات سبليت مع حفظ شحنة الفريون.</span></li>
-                  <li><i class="fa-solid fa-circle-check"></i><span>تأسيس وتمديد مواسير نحاس أمريكي/كوري بعزل حراري سميك.</span></li>
-                  <li><i class="fa-solid fa-circle-check"></i><span>توزيع مدروس لموقع الوحدة الداخلية لراحة تامة دون تيار هواء مباشر.</span></li>
-                </ul>
-              </div>
-              <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%85%D9%83%D9%8A%D9%81%D8%A7%D8%AA%20%D8%B3%D8%A8%D9%84%D9%8A%D8%AA%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-copper align-self-start">
-                <i class="fa-brands fa-whatsapp"></i> اطلب تركيب سبليت
-              </a>
-            </article>
-          </div>
-
-          <!-- Card 2 -->
-          <div class="col-md-6 col-lg-3 reveal">
-            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
-              <div>
-                <div class="service-icon-box"><i class="fa-solid fa-spray-can-sparkles"></i></div>
-                <h3 class="h5 fw-bold mb-2">صيانة مكيفات اسبلت</h3>
-                <p class="text-muted small mb-3" style="line-height:1.85;">
-                  غسيل وتنظيف شامل باستخدام أكياس الحماية المائية للحفاظ على الجدران والأثاث، إزالة الروائح، تسليك خط الصرف، فحص الكباستور والبوردة، كشف التسريبات، وشحن فريون أصلي مطابق للجهاز.
-                </p>
-              </div>
-              <a href="#split-maint" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
-            </article>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="col-md-6 col-lg-3 reveal">
-            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
-              <div>
-                <div class="service-icon-box"><i class="fa-solid fa-wind"></i></div>
-                <h3 class="h5 fw-bold mb-2">تركيب مكيفات دكت</h3>
-                <p class="text-muted small mb-3" style="line-height:1.85;">
-                  تنفيذ أنظمة الكونسيلد والدكت المخفي للفلل والشقق الفاخرة والمكاتب: تصنيع وتركيب مجاري الهواء المجلفنة، عزل حراري وصوتي، تركيب صناديق البلينيوم واللينير جريل الأنيقة بتوزيع متوازن.
-                </p>
-              </div>
-              <a href="#duct-services" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
-            </article>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="col-md-6 col-lg-3 reveal">
-            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
-              <div>
-                <div class="service-icon-box"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-                <h3 class="h5 fw-bold mb-2">صيانة مكيفات دكت</h3>
-                <p class="text-muted small mb-3" style="line-height:1.85;">
-                  فحص الوحدات المخفية فوق الأسقف المستعارة، معالجة ضعف دفع الهواء وتوازن الغرف، إصلاح تسربات الدكت والعزل التالف، وتنظيف فلاتر ومبادلات الحرارة وصواني تصريف المياه.
-                </p>
-              </div>
-              <a href="#duct-services" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
-            </article>
-          </div>
-
-          <!-- Card 5 -->
-          <div class="col-md-6 col-lg-3 reveal">
-            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
-              <div>
-                <div class="service-icon-box"><i class="fa-solid fa-server"></i></div>
-                <h3 class="h5 fw-bold mb-2">المكيفات الدولاب</h3>
-                <p class="text-muted small mb-3" style="line-height:1.85;">
-                  تركيب وصيانة المكيفات الدولاب (الفري ستاند) المخصصة للمساجد، المجالس الكبيرة، صالات الاستقبال، المطاعم والمحلات التجارية في جدة، مع تأمين كابلات الكهرباء والقدرة المناسبة.
-                </p>
-              </div>
-              <a href="#dolab" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
-            </article>
-          </div>
-
-          <!-- Card 6 -->
-          <div class="col-md-6 col-lg-3 reveal">
-            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
-              <div>
-                <div class="service-icon-box"><i class="fa-solid fa-industry"></i></div>
-                <h3 class="h5 fw-bold mb-2">المكيفات المركزية</h3>
-                <p class="text-muted small mb-3" style="line-height:1.85;">
-                  تركيب وصيانة وحدات التكييف المركزي (باكج، تشيلر، VRF/VRV) للمباني الإدارية والتجارية والفلل الكبيرة، فحص لوحات التحكم والكمبروسرات والمراوح الخارجية وبرامج الصيانة الوقائية.
-                </p>
-              </div>
-              <a href="#central-hvac" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
-            </article>
-          </div>
-
-          <!-- Card 7 -->
-          <div class="col-md-6 col-lg-3 reveal">
-            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
-              <div>
-                <div class="service-icon-box"><i class="fa-solid fa-temperature-arrow-down"></i></div>
-                <h3 class="h5 fw-bold mb-2">غرف التبريد والتجميد</h3>
-                <p class="text-muted small mb-3" style="line-height:1.85;">
-                  تجهيز وتركيب وصيانة غرف التبريد والتجميد للمطاعم، الملاحم، السوبرماركت، والمستودعات الغذائية والدوائية في جدة: ألواح ساندوتش بانل، وحدات تبخير وتكثيف، وثرموستات رقمية دقيقة.
-                </p>
-              </div>
-              <a href="#cold-rooms" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 5: SPLIT AC INSTALLATION SPOTLIGHT (BG: ph (13).jpg)
-         ============================================================ -->
-    <section id="split-install" class="section-pad bg-photo-section parallax overlay-deep" style="background-image:url('css/ph (13).jpg');">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6 reveal">
-            <span class="section-kicker light"><i class="fa-solid fa-screwdriver-wrench"></i> تركيب مكيفات سبليت بجدة</span>
-            <h2 class="section-title text-white">تركيب سبليت هندسي يضمن لك أعلى كفاءة تبريد وأقل أعطال في جو جدة</h2>
-            <p class="text-light opacity-90 mb-4" style="line-height:1.95;">
-              كثير من أعطال المكيفات مثل ضعف البرودة، تنقيط الماء داخل الغرفة، الاهتزاز، وتلف الكمبروسر لا يكون سببها الجهاز نفسه، بل أخطاء شائعة أثناء التركيب الأولي! في <strong>تركيب وصيانة مكيفات جدة</strong> نتبع بروتوكول تركيب قياسي يضمن بقاء مكيف السبليت بأعلى أداء رغم ارتفاع الحرارة الخارجية في جدة.
-            </p>
-            <div class="d-flex flex-wrap gap-3">
-              <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%85%D9%83%D9%8A%D9%81%20%D8%B3%D8%A8%D9%84%D9%8A%D8%AA%20%D8%A8%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-wa">
-                <i class="fa-brands fa-whatsapp"></i> احجز تركيب سبليت الآن
-              </a>
-              <a href="tel:+966547327599" class="btn-shiny btn-glass">
-                <i class="fa-solid fa-phone-volume"></i> استشارة فنية مباشرة
-              </a>
-            </div>
-          </div>
-          <div class="col-lg-6 reveal">
-            <div class="row g-3">
-              <div class="col-sm-6">
-                <div class="glossy-dark p-4 h-100">
-                  <i class="fa-solid fa-ruler-combined fs-3 mb-2" style="color:#8cf8f3;"></i>
-                  <h3 class="h6 fw-bold">وزنية وميزان ماء دقيق</h3>
-                  <p class="small text-light opacity-75 mb-0">تثبيت اللوحة الخلفية والوحدة الداخلية بميزان احترافي لمنع ارتجاع المياه أو حدوث ضوضاء أثناء التشغيل.</p>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="glossy-dark p-4 h-100">
-                  <i class="fa-solid fa-gauge-simple-high fs-3 mb-2" style="color:#ffd29d;"></i>
-                  <h3 class="h6 fw-bold">تفريغ هواء (فاكيوم) إلزامي</h3>
-                  <p class="small text-light opacity-75 mb-0">سحب الرطوبة والهواء غير القابل للتكثيف من المواسير بمضخة الفاكيوم لحماية الضاغط وزيت التبريد.</p>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="glossy-dark p-4 h-100">
-                  <i class="fa-solid fa-droplet-slash fs-3 mb-2" style="color:#8cf8f3;"></i>
-                  <h3 class="h6 fw-bold">عزل نحاس وخط صرف محكم</h3>
-                  <p class="small text-light opacity-75 mb-0">تغليف حراري مقاوم للشمس (UV) لمواسير النحاس وتثبيت مواسير التصريف بميلان هندسي واختبار فعلي بالماء.</p>
-                </div>
-              </div>
-              <div class="col-sm-6">
-                <div class="glossy-dark p-4 h-100">
-                  <i class="fa-solid fa-bolt fs-3 mb-2" style="color:#ffd29d;"></i>
-                  <h3 class="h6 fw-bold">توصيل كهربائي آمن</h3>
-                  <p class="small text-light opacity-75 mb-0">فحص القاطع وسماكة الكابل وأرضي الجهاز لضمان سلامة الدائرة الكهربائية وتجنب احتراق البوردة.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 6: SPLIT AC MAINTENANCE (Light + Text Over Image Cards)
-         ============================================================ -->
-    <section id="split-maint" class="section-pad bg-white">
-      <div class="container">
-        <div class="row align-items-end mb-4 g-3 reveal">
-          <div class="col-lg-8">
-            <span class="section-kicker"><i class="fa-solid fa-spray-can-sparkles"></i> صيانة وتنظيف مكيفات الاسبلت</span>
-            <h2 class="section-title mb-2">صيانة دورية تعيد لمكيفك قوة التبريد وتقضي على الروائح والأعطال المفاجئة</h2>
-            <p class="section-lead mb-0">
-              تراكم الغبار والرطوبة داخل المبخر والملف الخارجي يرفع الجهد على الكمبروسر ويضعف تدفق الهواء بشكل ملحوظ. نقدم في <strong>تركيب وصيانة مكيفات جدة</strong> صيانة متكاملة داخل أحياء جدة بدون فوضى وبأدوات متخصصة.
-            </p>
-          </div>
-          <div class="col-lg-4 text-lg-end">
-            <a href="#contact" class="btn-shiny btn-teal"><i class="fa-solid fa-calendar-check"></i> اطلب صيانة منزلك بجدة</a>
-          </div>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4 reveal">
-            <div class="img-text-overlay-card">
-              <img src="css/ph (7).jpg" alt="غسيل داخلي لمكيف سبليت بكيس حماية مائي لمنع اتساخ الجدران في جدة" loading="lazy">
-              <div class="overlay-body">
-                <span class="badge rounded-pill mb-2" style="background:rgba(20,184,184,0.32);color:#b0fffb;">غسيل بدون فوضى</span>
-                <h3 class="h5 fw-bold mb-2">غسيل الوحدة الداخلية بكيس الحماية</h3>
-                <p class="small opacity-90 mb-0">تنظيف الفلاتر والزعانف ومروحة التوزيع باستخدام مواد آمنة تقضي على البكتيريا والروائح الكريهة وتعيد الهواء النقي للغرفة.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4 reveal">
-            <div class="img-text-overlay-card">
-              <img src="css/ph (12).jpg" alt="غسيل رديتر الوحدة الخارجية لمكيف بجدة بضغط ماء مدروس" loading="lazy">
-              <div class="overlay-body">
-                <span class="badge rounded-pill mb-2" style="background:rgba(232,122,36,0.45);color:#ffe7cc;">أداء مثالي في الحر</span>
-                <h3 class="h5 fw-bold mb-2">غسيل المكثف والوحدة الخارجية</h3>
-                <p class="small opacity-90 mb-0">إزالة الأتربة والأملاح الساحلية العالقة برديتر الوحدة الخارجية في جدة لرفع قدرة طرد الحرارة وتقليل فصل الكمبروسر.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-12 col-lg-4 reveal">
-            <div class="img-text-overlay-card">
-              <img src="css/ph (6).jpg" alt="فني صيانة يفحص كهرباء ولوحة تحكم مكيف سبليت في جدة" loading="lazy">
-              <div class="overlay-body">
-                <span class="badge rounded-pill mb-2" style="background:rgba(20,184,184,0.32);color:#b0fffb;">إصلاح دقيق للأعطال</span>
-                <h3 class="h5 fw-bold mb-2">فحص الكهرباء وشحن الفريون</h3>
-                <p class="small opacity-90 mb-0">قياس الكباستور، الحساسات، كارت التشغيل، معالجة تسربات النحاس، وتعبئة غاز R410A أو R32 بالميزان والعدادات المعتمدة.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 7: INTERACTIVE AC DIAGNOSTIC HELPER (Dark Tool)
-         ============================================================ -->
-    <section id="diagnostics" class="section-pad diagnostic-section">
-      <div class="container">
-        <div class="text-center mx-auto mb-5 reveal" style="max-width:740px;">
-          <span class="section-kicker light"><i class="fa-solid fa-stethoscope"></i> أداة تشخيص ذكية</span>
-          <h2 class="section-title text-white">تشخيص سريع لعطل مكيفك قبل طلب الفني</h2>
-          <p class="text-light opacity-85 mb-0">
-            اختر العَرَض الذي تلاحظه في مكيفك الآن لتتعرف على الأسباب المحتملة والخطوة الآمنة المقترحة، مع إمكانية إرسال التشخيص مباشرة لفريقنا عبر واتساب داخل جدة.
-          </p>
-        </div>
-
-        <div class="row g-4 align-items-stretch">
-          <div class="col-lg-5 reveal">
-            <div class="d-grid gap-2" id="symptomButtons" role="tablist" aria-label="أعراض أعطال المكيفات">
-              <button type="button" class="symptom-btn active" data-symptom="weak">
-                <i class="fa-solid fa-temperature-high"></i>
-                <span>المكيف يشتغل لكن التبريد ضعيف أو هواء فاتر</span>
-              </button>
-              <button type="button" class="symptom-btn" data-symptom="leak">
-                <i class="fa-solid fa-droplet"></i>
-                <span>تنقيط أو نزول مياه من الوحدة الداخلية</span>
-              </button>
-              <button type="button" class="symptom-btn" data-symptom="noise">
-                <i class="fa-solid fa-volume-high"></i>
-                <span>صوت مزعج أو اهتزاز غير طبيعي أثناء التشغيل</span>
-              </button>
-              <button type="button" class="symptom-btn" data-symptom="smell">
-                <i class="fa-solid fa-biohazard"></i>
-                <span>رائحة رطوبة أو عفونة عند تشغيل المكيف</span>
-              </button>
-              <button type="button" class="symptom-btn" data-symptom="ice">
-                <i class="fa-solid fa-icicles"></i>
-                <span>تكون ثلج على مواسير النحاس أو زعانف الوحدة</span>
-              </button>
-              <button type="button" class="symptom-btn" data-symptom="off">
-                <i class="fa-solid fa-plug-circle-xmark"></i>
-                <span>المكيف لا يعمل أو يفصل القاطع الكهربائي</span>
-              </button>
-            </div>
-          </div>
-
-          <div class="col-lg-7 reveal">
-            <div class="diagnostic-result-box d-flex flex-column justify-content-between" id="diagnosticResult">
-              <div>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
-                  <span class="badge rounded-pill px-3 py-2" id="diagSeverity" style="background:rgba(232,122,36,0.25);color:#ffd29d;border:1px solid rgba(245,149,66,0.45);">أولوية الفحص: متوسطة إلى عالية</span>
-                  <small style="color:#8cf8f3;"><i class="fa-solid fa-wand-magic-sparkles me-1"></i> دليل تركيب وصيانة مكيفات جدة التفاعلي</small>
-                </div>
-                <h3 class="h4 fw-bold text-white mb-3" id="diagTitle">ضعف التبريد أو خروج هواء فاتر</h3>
-                <p class="text-light opacity-90 mb-3" id="diagDesc" style="line-height:1.9;">
-                  في مناخ جدة الحار يُعد ضعف التبريد من أكثر الشكاوى شيوعاً، وغالباً ينتج عن تراكم الغبار على الوحدة الخارجية أو نقص غاز الفريون أو ضعف مكثف التشغيل (الكباستور).
-                </p>
-                <div class="mb-3">
-                  <div class="fw-bold mb-2" style="color:#8cf8f3;">الأسباب المحتملة:</div>
-                  <ul class="check-list" id="diagCauses">
-                    <li><i class="fa-solid fa-triangle-exclamation text-warning"></i><span>اتساخ فلاتر الهواء أو ملفات المكثف الخارجي.</span></li>
-                    <li><i class="fa-solid fa-triangle-exclamation text-warning"></i><span>نقص شحنة الفريون بسبب تسريب دقيق في وصلات النحاس.</span></li>
-                    <li><i class="fa-solid fa-triangle-exclamation text-warning"></i><span>ضعف الكباستور مما يمنع الكمبروسر من الإقلاع الكامل.</span></li>
-                  </ul>
-                </div>
-                <div class="p-3 rounded-3 mb-4" style="background:rgba(20,184,184,0.14);border:1px solid rgba(140,248,243,0.28);">
-                  <div class="fw-bold small mb-1" style="color:#9dfaf5;"><i class="fa-solid fa-shield-heart me-1"></i> نصيحة آمنة قبل وصول الفني:</div>
-                  <div class="small text-light opacity-90" id="diagTip">تأكد من أن الريموت على وضع Cool (علامة الثلج) وأن درجة الحرارة مضبوطة بين 20 و22°C، وأوقف الجهاز مؤقتاً إن لاحظت سخونة زائدة بالخارج.</div>
-                </div>
-              </div>
-              <div class="d-flex flex-wrap gap-2">
-                <a href="#" id="diagWaBtn" target="_blank" rel="noopener" class="btn-shiny btn-wa">
-                  <i class="fa-brands fa-whatsapp"></i> أرسل التشخيص عبر واتساب
-                </a>
-                <a href="tel:+966547327599" class="btn-shiny btn-copper">
-                  <i class="fa-solid fa-phone-volume"></i> اتصال مباشر <span dir="ltr">0547327599</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 8: CONCEALED DUCT AC SYSTEMS (BG: ph (8).jpg)
-         ============================================================ -->
-    <section id="duct-services" class="section-pad bg-photo-section parallax overlay-soft" style="background-image:url('css/ph (8).jpg');">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-7 reveal">
-            <span class="section-kicker light"><i class="fa-solid fa-wind"></i> تركيب وصيانة مكيفات الدكت (الكونسيلد المخفي)</span>
-            <h2 class="section-title text-white">تكييف دكت مخفي يجمع بين الفخامة المعمارية والهدوء والتبريد المتوازن</h2>
-            <p class="text-light opacity-90 mb-4" style="line-height:1.95;">
-              تمنحك مكيفات الدكت المخفية مظهراً عصرياً متكاملاً دون أجهزة ظاهرة على الجدران، وهو ما يجعلها الخيار الأول للفلل الحديثة، الشقق الفاخرة، المجالس، والمكاتب في أحياء جدة الراقية مثل <strong>حي الشاطئ، الحمراء، أبحر الشمالية، البساتين، والروضة</strong>. تتولى <strong>تركيب وصيانة مكيفات جدة</strong> تصميم المسارات، وتفصيل مجاري الصاج المجلفن، وتغليفها بعزل حراري وصوتي ممتاز يمنع التكثيف وفقدان البرودة داخل الجبس بورد.
-            </p>
-            <div class="row g-3 mb-4">
-              <div class="col-md-6">
-                <ul class="check-list">
-                  <li><i class="fa-solid fa-circle-check"></i><span>تصنيع وتركيب دكت صاج مجلفن مع عزل خارجي وداخلي.</span></li>
-                  <li><i class="fa-solid fa-circle-check"></i><span>تنفيذ فتحات الهواء (لينير جريل) بدقة عالية مع الجبس.</span></li>
-                  <li><i class="fa-solid fa-circle-check"></i><span>تركيب دنابر موازنة الهواء لضبط برودة كل غرفة.</span></li>
-                </ul>
-              </div>
-              <div class="col-md-6">
-                <ul class="check-list">
-                  <li><i class="fa-solid fa-circle-check"></i><span>صيانة الوحدات المخفية عبر فتحات الصيانة (Access Panel).</span></li>
-                  <li><i class="fa-solid fa-circle-check"></i><span>تنظيف الفلاتر وصواني الصرف ومعالجة أي تسرب مائي.</span></li>
-                  <li><i class="fa-solid fa-circle-check"></i><span>فحص مرونة وصلات الكانفاس لمنع انتقال الاهتزاز والصوت.</span></li>
-                </ul>
-              </div>
-            </div>
-            <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%85%D9%83%D9%8A%D9%81%D8%A7%D8%AA%20%D8%AF%D9%83%D8%AA%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-copper">
-              <i class="fa-brands fa-whatsapp"></i> طلب معاينة أو صيانة دكت
-            </a>
-          </div>
-          <div class="col-lg-5 reveal">
-            <div class="glossy-dark p-3" style="border-radius:var(--radius-lg);">
-              <img src="css/ph (2).jpg" alt="فني يفحص ويصون وحدة مكيف دكت مخفي داخل سقف مستعار بجدة" class="w-100 rounded-4" style="aspect-ratio:4/5;object-fit:cover;" loading="lazy">
-              <div class="p-3 text-center">
-                <div class="fw-bold" style="color:#8cf8f3;">صيانة احترافية لوحدات السقف المخفية</div>
-                <small class="text-light opacity-75">تشمل الفلاتر، المراوح، المجاري المرنة، ولوحات التحكم الحائطية</small>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 9: FLOOR-STANDING (DOLAB) AC UNITS (Light + Featured Card)
-         ============================================================ -->
-    <section id="dolab" class="section-pad" style="background: var(--ice);">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-5 reveal order-lg-2">
-            <div class="img-text-overlay-card" style="min-height:460px;">
-              <img src="css/ph (3).jpg" alt="فني يقوم بصيانة مكيف دولاب فري ستاند داخل مكتب تجاري بجدة" loading="lazy">
-              <div class="overlay-body">
-                <span class="badge rounded-pill mb-2" style="background:rgba(20,184,184,0.35);color:#b0fffb;">قدرة دفع هواء عالية</span>
-                <h3 class="h4 fw-bold mb-1">المكيفات الدولاب للمساحات المفتوحة</h3>
-                <p class="small opacity-90 mb-0">تبريد سريع وفعال للمساجد والمجالس والمداخل والصالات الواسعة في جدة</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-7 reveal order-lg-1">
-            <span class="section-kicker copper"><i class="fa-solid fa-server"></i> تركيب وصيانة المكيفات الدولاب</span>
-            <h2 class="section-title">قوة تبريد استثنائية للمجالس الكبرى، المساجد، المعارض، والمطاعم</h2>
-            <p class="section-lead mb-3">
-              عندما تكون المساحة مفتوحة أو ذات أسقف مرتفعة وحركة دخول وخروج مستمرة، تبرز <strong>المكيفات الدولاب (Floor-Standing / Free-Stand)</strong> كحل عملي يمنحك دفع هواء طويل المدى وتبريداً سريعاً يغطي كامل أرجاء المكان في دقائق.
-            </p>
-            <p class="text-muted mb-4" style="line-height:1.95;">
-              نقدم في <strong>تركيب وصيانة مكيفات جدة</strong> داخل جدة خدمة تركيب احترافية للمكيفات الدولاب تشمل تثبيت القاعدة بشكل متزن يمنع الاهتزاز، تمديد كابلات الكهرباء ثلاثية الطور أو أحادية الطور حسب قدرة الجهاز، عزل النحاس بأعلى جودة، كما ننفذ الصيانة الكاملة وإصلاح مراوح الدفع والكروت الإلكترونية وشحن الفريون.
-            </p>
-            <div class="row g-3 mb-4">
-              <div class="col-6 col-md-4">
-                <div class="glossy-card p-3 text-center h-100">
-                  <i class="fa-solid fa-mosque fs-3 mb-2" style="color:var(--primary);"></i>
-                  <div class="fw-bold small">المساجد والمصليات</div>
-                </div>
-              </div>
-              <div class="col-6 col-md-4">
-                <div class="glossy-card p-3 text-center h-100">
-                  <i class="fa-solid fa-utensils fs-3 mb-2" style="color:var(--copper);"></i>
-                  <div class="fw-bold small">المطاعم والكافيهات</div>
-                </div>
-              </div>
-              <div class="col-12 col-md-4">
-                <div class="glossy-card p-3 text-center h-100">
-                  <i class="fa-solid fa-couch fs-3 mb-2" style="color:var(--primary);"></i>
-                  <div class="fw-bold small">المجالس وصالات المناسبات</div>
-                </div>
-              </div>
-            </div>
-            <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%85%D9%83%D9%8A%D9%81%20%D8%AF%D9%88%D9%84%D8%A7%D8%A8%20%D8%A8%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-teal">
-              <i class="fa-brands fa-whatsapp"></i> اطلب خدمة مكيفات دولاب
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 10: CENTRAL HVAC & PACKAGE SYSTEMS (BG: ph (5).jpg)
-         ============================================================ -->
-    <section id="central-hvac" class="section-pad bg-photo-section parallax overlay-deep" style="background-image:url('css/ph (5).jpg');">
-      <div class="container">
-        <div class="text-center mx-auto mb-5 reveal" style="max-width:790px;">
-          <span class="section-kicker light"><i class="fa-solid fa-industry"></i> التكييف المركزي والباكج والتشيلر</span>
-          <h2 class="section-title text-white">هندسة وصيانة التكييف المركزي للمباني السكنية والتجارية والصناعية بجدة</h2>
-          <p class="text-light opacity-90 mb-0" style="line-height:1.95;">
-            تمتلك <strong>تركيب وصيانة مكيفات جدة</strong> خبرة ميدانية متقدمة في التعامل مع وحدات التكييف المركزي (Package Units)، وأنظمة VRF/VRV، والتشيلرات فوق أسطح المباني والمنشآت التجارية في جدة، حيث نراعي في كل عملية صيانة أو تركيب طبيعة الأجواء الساحلية والغبار والرطوبة لضمان استمرارية التشغيل بأعلى كفاءة.
-          </p>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-3 reveal">
-            <div class="glossy-dark p-4 h-100">
-              <i class="fa-solid fa-cubes-stacked fs-2 mb-3" style="color:#8cf8f3;"></i>
-              <h3 class="h5 fw-bold mb-2">وحدات الباكج (Package)</h3>
-              <p class="small text-light opacity-80 mb-0">تركيب وصيانة وتوازن المراوح، استبدال السيور والرمان، فحص الكومبروسرات، ومعالجة عزل الصاج الخارجي على الأسطح.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 reveal">
-            <div class="glossy-dark p-4 h-100">
-              <i class="fa-solid fa-diagram-project fs-2 mb-3" style="color:#ffd29d;"></i>
-              <h3 class="h5 fw-bold mb-2">أنظمة VRF / VRV</h3>
-              <p class="small text-light opacity-80 mb-0">فحص كروت الإنفيرتر، معايرة صمامات التمدد الإلكترونية، تتبع رموز الأعطال، وموازنة توزيع الغاز على الوحدات المتعددة.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 reveal">
-            <div class="glossy-dark p-4 h-100">
-              <i class="fa-solid fa-microchip fs-2 mb-3" style="color:#8cf8f3;"></i>
-              <h3 class="h5 fw-bold mb-2">لوحات التحكم والأتمتة</h3>
-              <p class="small text-light opacity-80 mb-0">صيانة القواطع، الكونتاكتورات، الأوفرلود، الثرموستات الرقمية، وأنظمة حماية الجهد وطور الكهرباء الثلاثي.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-3 reveal">
-            <div class="glossy-dark p-4 h-100">
-              <i class="fa-solid fa-shield-heart fs-2 mb-3" style="color:#ffd29d;"></i>
-              <h3 class="h5 fw-bold mb-2">صيانة وقائية دورية</h3>
-              <p class="small text-light opacity-80 mb-0">برامج فحص وتنظيف ومعايرة مجدولة للمجمعات والمكاتب والمستشفيات والشركات للحفاظ على ثبات الأداء ومنع التوقف المفاجئ.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 11: COLD ROOMS & FREEZING CHAMBERS (Light + Layered Photos)
-         ============================================================ -->
-    <section id="cold-rooms" class="section-pad bg-white">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6 reveal">
-            <span class="section-kicker"><i class="fa-solid fa-temperature-arrow-down"></i> غرف التبريد والتجميد</span>
-            <h2 class="section-title">تركيب وصيانة غرف التبريد والتجميد بجدة وفق اشتراطات السلامة الغذائية والدوائية</h2>
-            <p class="section-lead mb-3">
-              نجاح أي مطعم أو ملحمة أو مخبز أو سوبرماركت أو مستودع أغذية وأدوية يعتمد على استقرار درجة حرارة غرف التبريد والتجميد دون تذبذب. في <strong>تركيب وصيانة مكيفات جدة</strong> نصمم وننفذ ونصون غرف التبريد (Chiller Rooms) وغرف التجميد العميق (Freezer Rooms) داخل جدة بأعلى مستويات العزل والدقة.
-            </p>
-            <ul class="check-list mb-4">
-              <li><i class="fa-solid fa-circle-check"></i><span>تركيب وتجميع ألواح الساندوتش بانل العازلة مع إحكام الفواصل والزوايا لمنع تسرب البرودة.</span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span>تركيب وحدات التبخير (Evaporators) ووحدات التكثيف الخارجية مع تمديد النحاس واختبار الضغط بالنيتروجين.</span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span>معايرة لوحات التحكم الرقمية (Thermostats) وأنظمة إذابة الثلج التلقائية (Defrost).</span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span>صيانة الأبواب المعزولة والستائر البلاستيكية الهوائية وجوانات الإغلاق المحكم.</span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span>تشخيص ومعالجة أعطال الكمبروسرات السكول والسيمي هيرميتيك وشحن الفريون المعتمد.</span></li>
-            </ul>
-            <div class="d-flex flex-wrap gap-2">
-              <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%BA%D8%B1%D9%81%D8%A9%20%D8%AA%D8%A8%D8%B1%D9%8A%D8%AF%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-wa">
-                <i class="fa-brands fa-whatsapp"></i> طلب خدمة غرف تبريد
-              </a>
-              <a href="tel:+966547327599" class="btn-shiny btn-copper">
-                <i class="fa-solid fa-phone-volume"></i> تحدث مع المهندس
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-6 reveal">
-            <div class="layered-photo-stack">
-              <div class="floating-caption-chip">
-                <i class="fa-solid fa-snowflake text-info me-1"></i> تبريد وتجميد مستقر للمطاعم والمستودعات
-              </div>
-              <img src="css/ph (4).jpg" alt="تركيب وحدة مبخر داخل غرفة تبريد وتخزين مواد غذائية بجدة" class="layered-main-img" loading="lazy">
-              <img src="css/ph (11).jpg" alt="تمديد مواسير النحاس وفحص وحدة تبريد داخل غرفة تجميد بجدة" class="layered-sub-img" loading="lazy">
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 12: INTERACTIVE BTU / TON CAPACITY CALCULATOR (No Prices!)
-         ============================================================ -->
-    <section id="calculator" class="section-pad calculator-section">
-      <div class="container">
-        <div class="text-center mx-auto mb-5 reveal" style="max-width:750px;">
-          <span class="section-kicker"><i class="fa-solid fa-calculator"></i> أداة ذكية مجانية</span>
-          <h2 class="section-title">حاسبة قدرة التكييف المناسبة لمساحتك في جدة</h2>
-          <p class="section-lead mx-auto">
-            اختيار قدرة مكيف أقل من المطلوب يُنهك الكمبروسر ويضعف البرودة في صيف جدة، واختيار قدرة زائدة عن الحاجة يسبب فصل متكرر ورطوبة غير مريحة. احسب السعة التقديرية والنظام الأنسب لك الآن بخطوات بسيطة.
-          </p>
-        </div>
-
-        <div class="row g-4 align-items-stretch">
-          <div class="col-lg-7 reveal">
-            <div class="calc-panel h-100">
-              <div class="mb-4">
-                <div class="d-flex justify-content-between align-items-center mb-2">
-                  <label for="calcArea" class="fw-bold">مساحة المكان (متر مربع)</label>
-                  <span class="badge rounded-pill px-3 py-2" style="background:var(--bg-dark);color:#8cf8f3;font-size:0.95rem;"><span id="calcAreaDisplay">28</span> م²</span>
-                </div>
-                <input type="range" class="form-range" min="10" max="150" step="2" value="28" id="calcArea">
-                <div class="d-flex justify-content-between small text-muted">
-                  <span>10 م² (غرفة صغيرة)</span>
-                  <span>80 م² (صالة/مجلس)</span>
-                  <span>150 م² (معرض/قاعة)</span>
-                </div>
-              </div>
-
-              <div class="row g-3 mb-3">
-                <div class="col-md-6">
-                  <label for="calcSpaceType" class="form-label fw-bold">نوع الاستخدام</label>
-                  <select id="calcSpaceType" class="form-select form-select-custom">
-                    <option value="bedroom">غرفة نوم / دراسة</option>
-                    <option value="living" selected>صالة معيشة / مجلس عائلي</option>
-                    <option value="majlis">مجلس ضيوف واسع / استراحة</option>
-                    <option value="office">مكتب / شركة / عيادة</option>
-                    <option value="shop">محل تجاري / مطعم / كافيه</option>
-                  </select>
-                </div>
-                <div class="col-md-6">
-                  <label for="calcSun" class="form-label fw-bold">تعرض المكان للشمس</label>
-                  <select id="calcSun" class="form-select form-select-custom">
-                    <option value="low">مظلل / دور أرضي أو أوسط</option>
-                    <option value="medium" selected>شمس متوسطة / واجهة واحدة</option>
-                    <option value="high">شمس مباشرة / دور أخير أو واجهات زجاجية</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label for="calcCeiling" class="form-label fw-bold">ارتفاع السقف</label>
-                  <select id="calcCeiling" class="form-select form-select-custom">
-                    <option value="normal" selected>عادي (حتى 3 أمتار)</option>
-                    <option value="high">مرتفع (3.1 إلى 4 أمتار)</option>
-                    <option value="double">مرتفع جداً / دبل هايت</option>
-                  </select>
-                </div>
-                <div class="col-md-6">
-                  <label for="calcPref" class="form-label fw-bold">تفضيل المظهر والتركيب</label>
-                  <select id="calcPref" class="form-select form-select-custom">
-                    <option value="any" selected>اقترح الأفضل هندسياً</option>
-                    <option value="hidden">مخفي وأنيق (دكت كونسيلد)</option>
-                    <option value="wall">سهل وسريع (سبليت جداري)</option>
-                    <option value="heavy">دفع هواء قوي (دولاب / مركزي)</option>
-                  </select>
-                </div>
-              </div>
-
-              <p class="small text-muted mt-4 mb-0">
-                <i class="fa-solid fa-circle-info me-1 text-info"></i>
-                الحسبة تقديرية ومخصصة لمناخ جدة الحار والرطب. لتأكيد المقاس الدقيق وموقع التمديدات يفضل تنسيق معاينة ميدانية.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-5 reveal">
-            <div class="calc-output-card">
-              <div>
-                <span class="badge rounded-pill mb-3" style="background:rgba(20,184,184,0.22);color:#9dfaf5;border:1px solid rgba(140,248,243,0.32);">التوصية الهندسية لمساحتك</span>
-                <div class="small text-light opacity-75 mb-1">القدرة التبريدية المقترحة</div>
-                <div class="calc-result-big mb-1" id="calcBtuResult">24,000 BTU</div>
-                <div class="fw-bold fs-5 mb-4" style="color:#ffd29d;" id="calcTonResult">يعادل تقريباً 2 طن تبريد</div>
-
-                <div class="p-3 rounded-3 mb-3" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14);">
-                  <div class="small text-light opacity-75">النظام الأنسب لك:</div>
-                  <div class="fw-bold fs-6 mt-1" id="calcSystemType" style="color:#ffffff;">مكيف سبليت جداري إنفيرتر (24 ألف وحدة)</div>
-                </div>
-
-                <p class="small text-light opacity-85 mb-4" id="calcNote" style="line-height:1.85;">
-                  يُنصح بمكيف سبليت إنفيرتر عالي الكفاءة لتحمل أجواء جدة وتوفير ثبات في درجة الحرارة والهدوء داخل الصالة.
-                </p>
-              </div>
-              <a href="#" id="calcWaBtn" target="_blank" rel="noopener" class="btn-shiny btn-wa w-100">
-                <i class="fa-brands fa-whatsapp fs-5"></i> أرسل النتيجة لخبرائنا في جدة
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 13: 5-STEP WORK PROCESS (BG: ph (10).jpg)
-         ============================================================ -->
-    <section id="process" class="section-pad bg-photo-section parallax overlay-deep" style="background-image:url('css/ph (10).jpg');">
-      <div class="container">
-        <div class="text-center mx-auto mb-5 reveal" style="max-width:740px;">
-          <span class="section-kicker light"><i class="fa-solid fa-route"></i> آلية العمل الواضحة</span>
-          <h2 class="section-title text-white">كيف ننفذ خدمتك من أول رسالة حتى تسليم التبريد المثالي؟</h2>
-          <p class="text-light opacity-85 mb-0">
-            تجربة سلسة ومنظمة تجعل العميل مطمئناً وواضحاً في كل خطوة دون أي تعقيد أو إهدار للوقت.
-          </p>
-        </div>
-
-        <div class="row g-3 g-lg-4 justify-content-center">
-          <div class="col-md-6 col-lg reveal">
-            <div class="glossy-dark p-4 h-100">
-              <div class="step-number-badge">01</div>
-              <h3 class="h6 fw-bold mb-2">التواصل وتحديد الحي</h3>
-              <p class="small text-light opacity-80 mb-0">راسلنا واتساب أو اتصل وأخبرنا باسم حيك داخل جدة ونوع المكيف أو العطل الظاهر.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg reveal">
-            <div class="glossy-dark p-4 h-100">
-              <div class="step-number-badge">02</div>
-              <h3 class="h6 fw-bold mb-2">المعاينة والفحص الفني</h3>
-              <p class="small text-light opacity-80 mb-0">يصل الفني بالأدوات المناسبة لإجراء فحص عملي دقيق وتحديد خطة العمل الأنسب.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg reveal">
-            <div class="glossy-dark p-4 h-100">
-              <div class="step-number-badge">03</div>
-              <h3 class="h6 fw-bold mb-2">التنفيذ بمعايير عالية</h3>
-              <p class="small text-light opacity-80 mb-0">تركيب أو صيانة متقنة مع حماية الأثاث والجدران واستخدام خامات عزل وتبريد معتمدة.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg reveal">
-            <div class="glossy-dark p-4 h-100">
-              <div class="step-number-badge">04</div>
-              <h3 class="h6 fw-bold mb-2">اختبار الأداء والفاكيوم</h3>
-              <p class="small text-light opacity-80 mb-0">قياس ضغط الفريون، شدة التيار، سلامة خط التصريف، وبرودة الهواء الخارجة من الوحدة.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg reveal">
-            <div class="glossy-dark p-4 h-100">
-              <div class="step-number-badge">05</div>
-              <h3 class="h6 fw-bold mb-2">النظافة وتوجيهات العناية</h3>
-              <p class="small text-light opacity-80 mb-0">ترك المكان نظيفاً تماماً مع تقديم نصائح عملية للحفاظ على أداء مكيفك لأطول فترة.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 14: PORTFOLIO GALLERY — ALL 24 IMAGES (p 1-10 + ph 1-14)
-         ============================================================ -->
+    <!-- أعمالنا -->
     <section id="portfolio" class="section-pad bg-white">
       <div class="container">
         <div class="text-center mx-auto mb-4 reveal" style="max-width:790px;">
-          <span class="section-kicker"><i class="fa-solid fa-images"></i> معرض أعمالنا الكامل</span>
-          <h2 class="section-title">شاهد أعمالنا الميدانية والهندسية في تركيب وصيانة المكيفات وغرف التبريد</h2>
-          <p class="section-lead mx-auto">
-            مجموعة شاملة تضم <strong>جميع صور أعمالنا الميدانية (P) وصور خدماتنا الاحترافية (PH)</strong> — اضغط على أي صورة لعرضها بالحجم الكامل مع التفاصيل.
-          </p>
+          <span class="section-kicker"><i class="fa-solid fa-images"></i> أعمالنا</span>
+          <h2 class="section-title">من أعمالنا في جدة</h2>
         </div>
 
         <!-- Category Filter Tabs -->
         <div class="d-flex flex-wrap justify-content-center gap-2 mb-4 reveal" id="portfolioFilters" role="tablist" aria-label="تصفية معرض الأعمال">
-          <button type="button" class="filter-pill-btn active" data-filter="all">الكل (24 صورة)</button>
+          <button type="button" class="filter-pill-btn active" data-filter="all">الكل</button>
           <button type="button" class="filter-pill-btn" data-filter="split">مكيفات سبليت</button>
           <button type="button" class="filter-pill-btn" data-filter="duct">دكت ومخفي</button>
           <button type="button" class="filter-pill-btn" data-filter="central">مركزي ودولاب</button>
           <button type="button" class="filter-pill-btn" data-filter="cold">غرف التبريد</button>
         </div>
 
-        <!-- All 24 images rendered dynamically & cleanly with JS-enhanced lightbox + SEO static markup -->
-        <div class="row g-3 g-md-4" id="portfolioGrid">
+        <!-- صور الشغل -->
+        <div class="row g-3 g-md-4 justify-content-center" id="portfolioGrid">
           <!-- REAL WORK PHOTOS: p (1) to p (10) -->
           <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="duct">
             <div class="gallery-card" data-idx="0" data-src="css/p (1).jpeg" data-title="تمديد وعزل دكت خارجي فوق السطح" data-catlabel="دكت ومخفي" data-desc="تنفيذ وعزل حراري كامل لمجاري الهواء (الدكت) الخارجية المقاومة لشمس ورطوبة جدة.">
@@ -3189,129 +2501,481 @@
           </div>
 
           <!-- STUDIO / HIGH-RES PHOTOS: ph (1) to ph (14) -->
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="split">
-            <div class="gallery-card" data-idx="10" data-src="css/ph (1).jpg" data-title="تركيب وفحص مكيف سبليت في صالة منزلية" data-catlabel="مكيفات سبليت" data-desc="فحص التوصيلات الكهربائية ولوحة التحكم الداخلية أثناء تركيب مكيف سبليت منزلي بأدوات متكاملة.">
-              <span class="gallery-cat-badge">سبليت</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (1).jpg" alt="تركيب وصيانة مكيف سبليت داخل صالة حديثة بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">تركيب وفحص سبليت منزلي</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: ABOUT US (Layered Text + Overlapping Photos)
+         ============================================================ -->
+    <section id="about" class="section-pad" style="background: var(--ice);">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <div class="layered-photo-stack">
+              <div class="floating-caption-chip">
+                <i class="fa-solid fa-shield-halved text-info me-1"></i>
+                تركيب وصيانة مكيفات جدة — كفاءة تبريد مصممة لجو جدة
+              </div>
+              <img src="css/ph (13).jpg" alt="فنيان من تركيب وصيانة مكيفات جدة يقومان بتركيب مكيف سبليت بدقة في جدة" class="layered-main-img" loading="lazy">
+              <img src="css/p (2).jpeg" alt="تركيب فعلي لمكيف سبليت جداري بتشطيب نظيف داخل أحد منازل جدة" class="layered-sub-img" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <span class="section-kicker"><i class="fa-solid fa-building-shield"></i> من نحن</span>
+            <h2 class="section-title">متخصصون في التكييف والتبريد بجدة</h2>
+            <p class="section-lead mb-3">شركة مرخصة من وزارة التجارة برقم وطني موحد 7055562131، متخصصة في التكييف والتبريد داخل جدة.</p>
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <div class="glossy-card p-3 h-100">
+                  <div class="fw-bold text-dark mb-1"><i class="fa-solid fa-check-double text-success me-1"></i> تشخيص علمي بدون تخمين</div>
+                  <small class="text-muted">نستخدم عدادات ضغط رقمية وأجهزة قياس الأمبير للكشف عن السبب الحقيقي لكل عطل.</small>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glossy-card p-3 h-100">
+                  <div class="fw-bold text-dark mb-1"><i class="fa-solid fa-check-double text-success me-1"></i> تغطية موثوقة داخل جدة فقط</div>
+                  <small class="text-muted">فرق ميدانية موزعة لخدمة 21 حياً رئيسياً شمال ووسط وشرق وجنوب جدة.</small>
+                </div>
+              </div>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#services" class="btn-shiny btn-teal"><i class="fa-solid fa-list-check"></i> استكشف جميع الخدمات</a>
+              <a href="#footer" class="btn-shiny" style="background:#e0f2f1;color:#0a3a40;"><i class="fa-solid fa-certificate"></i> عرض السجل التجاري</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: CORE SERVICES OVERVIEW (7 Comprehensive Services)
+         ============================================================ -->
+    <section id="services" class="section-pad bg-white">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width:780px;">
+          <span class="section-kicker"><i class="fa-solid fa-snowflake"></i> خدماتنا المتكاملة داخل جدة</span>
+          <h2 class="section-title">خدماتنا</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Featured Card 1 -->
+          <div class="col-lg-6 reveal">
+            <article class="glossy-card service-card-featured p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <div class="service-icon-box mb-0"><i class="fa-solid fa-fan"></i></div>
+                  <span class="badge rounded-pill" style="background:rgba(245,149,66,0.22);color:#ffd29d;border:1px solid rgba(245,149,66,0.45);">الأكثر طلباً في جدة</span>
+                </div>
+                <h3 class="h4 fw-bold mb-2">تركيب مكيفات سبليت بجدة</h3>
+                <p style="line-height:1.9;">تركيب ونقل السبليت بميزان دقيق، مع عزل النحاس وضبط الصرف والفاكيوم.</p>
+                <ul class="check-list mb-4">
+                  <li><i class="fa-solid fa-circle-check"></i><span>فك ونقل وإعادة تركيب مكيفات سبليت مع حفظ شحنة الفريون.</span></li>
+                  <li><i class="fa-solid fa-circle-check"></i><span>تأسيس وتمديد مواسير نحاس أمريكي/كوري بعزل حراري سميك.</span></li>
+                  <li><i class="fa-solid fa-circle-check"></i><span>توزيع مدروس لموقع الوحدة الداخلية لراحة تامة دون تيار هواء مباشر.</span></li>
+                </ul>
+              </div>
+              <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%85%D9%83%D9%8A%D9%81%D8%A7%D8%AA%20%D8%B3%D8%A8%D9%84%D9%8A%D8%AA%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-copper align-self-start">
+                <i class="fa-brands fa-whatsapp"></i> اطلب تركيب سبليت
+              </a>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="service-icon-box"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+                <h3 class="h5 fw-bold mb-2">صيانة مكيفات اسبلت</h3>
+                <p class="text-muted small mb-3" style="line-height:1.85;">غسيل بكيس الحماية، تسليك الصرف، كشف التسريب وشحن الفريون.</p>
+              </div>
+              <a href="#split-maint" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="service-icon-box"><i class="fa-solid fa-wind"></i></div>
+                <h3 class="h5 fw-bold mb-2">تركيب مكيفات دكت</h3>
+                <p class="text-muted small mb-3" style="line-height:1.85;">تركيب مجاري الهواء وعزلها وتوزيع الفتحات بشكل أنيق.</p>
+              </div>
+              <a href="#duct-services" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
+            </article>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="service-icon-box"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3 class="h5 fw-bold mb-2">صيانة مكيفات دكت</h3>
+                <p class="text-muted small mb-3" style="line-height:1.85;">معالجة ضعف الهواء وتسريب الدكت وتنظيف الفلاتر والصواني.</p>
+              </div>
+              <a href="#duct-services" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
+            </article>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="service-icon-box"><i class="fa-solid fa-server"></i></div>
+                <h3 class="h5 fw-bold mb-2">المكيفات الدولاب</h3>
+                <p class="text-muted small mb-3" style="line-height:1.85;">تركيب وصيانة الدولاب للمساجد والمجالس والمحلات.</p>
+              </div>
+              <a href="#dolab" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
+            </article>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="service-icon-box"><i class="fa-solid fa-industry"></i></div>
+                <h3 class="h5 fw-bold mb-2">المكيفات المركزية</h3>
+                <p class="text-muted small mb-3" style="line-height:1.85;">تركيب وصيانة الباكج والتشيلر للمباني التجارية والفلل الكبيرة.</p>
+              </div>
+              <a href="#central-hvac" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
+            </article>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="glossy-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="service-icon-box"><i class="fa-solid fa-temperature-arrow-down"></i></div>
+                <h3 class="h5 fw-bold mb-2">غرف التبريد والتجميد</h3>
+                <p class="text-muted small mb-3" style="line-height:1.85;">تجهيز وصيانة غرف التبريد للمطاعم والملاحم والمستودعات.</p>
+              </div>
+              <a href="#cold-rooms" class="fw-bold text-decoration-none" style="color:var(--primary);">تفاصيل الخدمة <i class="fa-solid fa-arrow-left ms-1"></i></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: SPLIT AC INSTALLATION SPOTLIGHT (BG: ph (13).jpg)
+         ============================================================ -->
+    <section id="split-install" class="section-pad bg-photo-section parallax overlay-deep" style="background-image:url('css/ph (13).jpg');">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <span class="section-kicker light"><i class="fa-solid fa-screwdriver-wrench"></i> تركيب مكيفات سبليت بجدة</span>
+            <h2 class="section-title text-white">تركيب مكيفات سبليت</h2>
+            <p class="text-light opacity-90 mb-4" style="line-height:1.95;">أغلب الأعطال سببها التركيب الغلط، عشان كده نلتزم بخطوات تركيب قياسية.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%85%D9%83%D9%8A%D9%81%20%D8%B3%D8%A8%D9%84%D9%8A%D8%AA%20%D8%A8%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-wa">
+                <i class="fa-brands fa-whatsapp"></i> احجز تركيب سبليت الآن
+              </a>
+              <a href="tel:+966547327599" class="btn-shiny btn-glass">
+                <i class="fa-solid fa-phone-volume"></i> استشارة فنية مباشرة
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="glossy-dark p-4 h-100">
+                  <i class="fa-solid fa-ruler-combined fs-3 mb-2" style="color:#8cf8f3;"></i>
+                  <h3 class="h6 fw-bold">وزنية وميزان ماء دقيق</h3>
+                  <p class="small text-light opacity-75 mb-0">تثبيت بميزان دقيق.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glossy-dark p-4 h-100">
+                  <i class="fa-solid fa-gauge-simple-high fs-3 mb-2" style="color:#ffd29d;"></i>
+                  <h3 class="h6 fw-bold">تفريغ هواء (فاكيوم) إلزامي</h3>
+                  <p class="small text-light opacity-75 mb-0">لحماية الكمبروسر.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glossy-dark p-4 h-100">
+                  <i class="fa-solid fa-droplet-slash fs-3 mb-2" style="color:#8cf8f3;"></i>
+                  <h3 class="h6 fw-bold">عزل نحاس وخط صرف محكم</h3>
+                  <p class="small text-light opacity-75 mb-0">عزل مقاوم للشمس وصرف مضبوط.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="glossy-dark p-4 h-100">
+                  <i class="fa-solid fa-bolt fs-3 mb-2" style="color:#ffd29d;"></i>
+                  <h3 class="h6 fw-bold">توصيل كهربائي آمن</h3>
+                  <p class="small text-light opacity-75 mb-0">فحص القاطع والكابل والأرضي.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: SPLIT AC MAINTENANCE (Light + Text Over Image Cards)
+         ============================================================ -->
+    <section id="split-maint" class="section-pad bg-white">
+      <div class="container">
+        <div class="row align-items-end mb-4 g-3 reveal">
+          <div class="col-lg-8">
+            <span class="section-kicker"><i class="fa-solid fa-spray-can-sparkles"></i> صيانة وتنظيف مكيفات الاسبلت</span>
+            <h2 class="section-title mb-2">صيانة وتنظيف السبليت</h2>
+            <p class="section-lead mb-0">صيانة كاملة في بيتك بأدوات متخصصة وبدون فوضى.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="#contact" class="btn-shiny btn-teal"><i class="fa-solid fa-calendar-check"></i> اطلب صيانة منزلك بجدة</a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="img-text-overlay-card">
+              <img src="css/ph (7).jpg" alt="غسيل داخلي لمكيف سبليت بكيس حماية مائي لمنع اتساخ الجدران في جدة" loading="lazy">
+              <div class="overlay-body">
+                <span class="badge rounded-pill mb-2" style="background:rgba(20,184,184,0.32);color:#b0fffb;">غسيل بدون فوضى</span>
+                <h3 class="h5 fw-bold mb-2">غسيل الوحدة الداخلية بكيس الحماية</h3>
+                <p class="small opacity-90 mb-0">تنظيف الفلاتر والمروحة وإزالة الروائح.</p>
+              </div>
             </div>
           </div>
 
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="duct">
-            <div class="gallery-card" data-idx="11" data-src="css/ph (2).jpg" data-title="صيانة وحدة دكت سقفية مخفية" data-catlabel="دكت ومخفي" data-desc="فحص مروحة السحب والعزل ومجاري الهواء المرنة للوحدات المخفية فوق الأسقف المستعارة.">
-              <span class="gallery-cat-badge">دكت ومخفي</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (2).jpg" alt="صيانة وحدة مكيف دكت سقفية في جدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">صيانة وحدة دكت مخفية</div></div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="img-text-overlay-card">
+              <img src="css/ph (12).jpg" alt="غسيل رديتر الوحدة الخارجية لمكيف بجدة بضغط ماء مدروس" loading="lazy">
+              <div class="overlay-body">
+                <span class="badge rounded-pill mb-2" style="background:rgba(232,122,36,0.45);color:#ffe7cc;">أداء مثالي في الحر</span>
+                <h3 class="h5 fw-bold mb-2">غسيل المكثف والوحدة الخارجية</h3>
+                <p class="small opacity-90 mb-0">إزالة الأتربة والأملاح لتحسين التبريد.</p>
+              </div>
             </div>
           </div>
 
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="central">
-            <div class="gallery-card" data-idx="12" data-src="css/ph (3).jpg" data-title="صيانة مكيف دولاب فري ستاند" data-catlabel="مركزي ودولاب" data-desc="فحص الملف الداخلي والدائرة الكهربائية لمكيف دولاب مخصص للمكاتب والمساحات الكبيرة.">
-              <span class="gallery-cat-badge">دولاب</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (3).jpg" alt="صيانة مكيف دولاب فري ستاند في مكتب بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">صيانة مكيف دولاب</div></div>
+          <div class="col-md-12 col-lg-4 reveal">
+            <div class="img-text-overlay-card">
+              <img src="css/ph (6).jpg" alt="فني صيانة يفحص كهرباء ولوحة تحكم مكيف سبليت في جدة" loading="lazy">
+              <div class="overlay-body">
+                <span class="badge rounded-pill mb-2" style="background:rgba(20,184,184,0.32);color:#b0fffb;">إصلاح دقيق للأعطال</span>
+                <h3 class="h5 fw-bold mb-2">فحص الكهرباء وشحن الفريون</h3>
+                <p class="small opacity-90 mb-0">فحص الكباستور والكارت، وتعبئة الفريون بالميزان.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8: CONCEALED DUCT AC SYSTEMS (BG: ph (8).jpg)
+         ============================================================ -->
+    <section id="duct-services" class="section-pad bg-photo-section parallax overlay-soft" style="background-image:url('css/ph (8).jpg');">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 reveal">
+            <span class="section-kicker light"><i class="fa-solid fa-wind"></i> تركيب وصيانة مكيفات الدكت (الكونسيلد المخفي)</span>
+            <h2 class="section-title text-white">تكييف الدكت المخفي</h2>
+            <p class="text-light opacity-90 mb-4" style="line-height:1.95;">مظهر أنيق بدون أجهزة ظاهرة، مناسب للفلل والمجالس والمكاتب.</p>
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <ul class="check-list">
+                  <li><i class="fa-solid fa-circle-check"></i><span>تصنيع وتركيب دكت صاج مجلفن مع عزل خارجي وداخلي.</span></li>
+                  <li><i class="fa-solid fa-circle-check"></i><span>تنفيذ فتحات الهواء (لينير جريل) بدقة عالية مع الجبس.</span></li>
+                  <li><i class="fa-solid fa-circle-check"></i><span>تركيب دنابر موازنة الهواء لضبط برودة كل غرفة.</span></li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul class="check-list">
+                  <li><i class="fa-solid fa-circle-check"></i><span>صيانة الوحدات المخفية عبر فتحات الصيانة (Access Panel).</span></li>
+                  <li><i class="fa-solid fa-circle-check"></i><span>تنظيف الفلاتر وصواني الصرف ومعالجة أي تسرب مائي.</span></li>
+                  <li><i class="fa-solid fa-circle-check"></i><span>فحص مرونة وصلات الكانفاس لمنع انتقال الاهتزاز والصوت.</span></li>
+                </ul>
+              </div>
+            </div>
+            <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%85%D9%83%D9%8A%D9%81%D8%A7%D8%AA%20%D8%AF%D9%83%D8%AA%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-copper">
+              <i class="fa-brands fa-whatsapp"></i> طلب معاينة أو صيانة دكت
+            </a>
+          </div>
+          <div class="col-lg-5 reveal">
+            <div class="glossy-dark p-3" style="border-radius:var(--radius-lg);">
+              <img src="css/ph (2).jpg" alt="فني يفحص ويصون وحدة مكيف دكت مخفي داخل سقف مستعار بجدة" class="w-100 rounded-4" style="aspect-ratio:4/5;object-fit:cover;" loading="lazy">
+              <div class="p-3 text-center">
+                <div class="fw-bold" style="color:#8cf8f3;">صيانة احترافية لوحدات السقف المخفية</div>
+                <small class="text-light opacity-75">تشمل الفلاتر، المراوح، المجاري المرنة، ولوحات التحكم الحائطية</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9: FLOOR-STANDING (DOLAB) AC UNITS (Light + Featured Card)
+         ============================================================ -->
+    <section id="dolab" class="section-pad" style="background: var(--ice);">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal order-lg-2">
+            <div class="img-text-overlay-card" style="min-height:460px;">
+              <img src="css/ph (3).jpg" alt="فني يقوم بصيانة مكيف دولاب فري ستاند داخل مكتب تجاري بجدة" loading="lazy">
+              <div class="overlay-body">
+                <span class="badge rounded-pill mb-2" style="background:rgba(20,184,184,0.35);color:#b0fffb;">قدرة دفع هواء عالية</span>
+                <h3 class="h4 fw-bold mb-1">المكيفات الدولاب للمساحات المفتوحة</h3>
+                <p class="small opacity-90 mb-0">تبريد سريع وفعال للمساجد والمجالس والمداخل والصالات الواسعة في جدة</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7 reveal order-lg-1">
+            <span class="section-kicker copper"><i class="fa-solid fa-server"></i> تركيب وصيانة المكيفات الدولاب</span>
+            <h2 class="section-title">المكيفات الدولاب</h2>
+            <p class="section-lead mb-3">حل قوي للمساحات المفتوحة والأسقف العالية.</p>
+            <p class="text-muted mb-4" style="line-height:1.95;">تركيب ثابت وآمن، مع الصيانة وإصلاح المراوح والكروت وشحن الفريون.</p>
+            <div class="row g-3 mb-4">
+              <div class="col-6 col-md-4">
+                <div class="glossy-card p-3 text-center h-100">
+                  <i class="fa-solid fa-mosque fs-3 mb-2" style="color:var(--primary);"></i>
+                  <div class="fw-bold small">المساجد والمصليات</div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4">
+                <div class="glossy-card p-3 text-center h-100">
+                  <i class="fa-solid fa-utensils fs-3 mb-2" style="color:var(--copper);"></i>
+                  <div class="fw-bold small">المطاعم والكافيهات</div>
+                </div>
+              </div>
+              <div class="col-12 col-md-4">
+                <div class="glossy-card p-3 text-center h-100">
+                  <i class="fa-solid fa-couch fs-3 mb-2" style="color:var(--primary);"></i>
+                  <div class="fw-bold small">المجالس وصالات المناسبات</div>
+                </div>
+              </div>
+            </div>
+            <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%85%D9%83%D9%8A%D9%81%20%D8%AF%D9%88%D9%84%D8%A7%D8%A8%20%D8%A8%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-teal">
+              <i class="fa-brands fa-whatsapp"></i> اطلب خدمة مكيفات دولاب
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 10: CENTRAL HVAC & PACKAGE SYSTEMS (BG: ph (5).jpg)
+         ============================================================ -->
+    <section id="central-hvac" class="section-pad bg-photo-section parallax overlay-deep" style="background-image:url('css/ph (5).jpg');">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width:790px;">
+          <span class="section-kicker light"><i class="fa-solid fa-industry"></i> التكييف المركزي والباكج والتشيلر</span>
+          <h2 class="section-title text-white">التكييف المركزي</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <div class="glossy-dark p-4 h-100">
+              <i class="fa-solid fa-cubes-stacked fs-2 mb-3" style="color:#8cf8f3;"></i>
+              <h3 class="h5 fw-bold mb-2">وحدات الباكج (Package)</h3>
+              <p class="small text-light opacity-80 mb-0">تركيب وصيانة وحدات الأسطح.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="glossy-dark p-4 h-100">
+              <i class="fa-solid fa-microchip fs-2 mb-3" style="color:#8cf8f3;"></i>
+              <h3 class="h5 fw-bold mb-2">لوحات التحكم والأتمتة</h3>
+              <p class="small text-light opacity-80 mb-0">صيانة القواطع والثرموستات.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="glossy-dark p-4 h-100">
+              <i class="fa-solid fa-shield-heart fs-2 mb-3" style="color:#ffd29d;"></i>
+              <h3 class="h5 fw-bold mb-2">صيانة وقائية دورية</h3>
+              <p class="small text-light opacity-80 mb-0">فحص وتنظيف مجدول.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 11: COLD ROOMS & FREEZING CHAMBERS (Light + Layered Photos)
+         ============================================================ -->
+    <section id="cold-rooms" class="section-pad bg-white">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <span class="section-kicker"><i class="fa-solid fa-temperature-arrow-down"></i> غرف التبريد والتجميد</span>
+            <h2 class="section-title">غرف التبريد والتجميد</h2>
+            <p class="section-lead mb-3">ننفذ ونصون غرف التبريد والتجميد بعزل ودقة عالية.</p>
+            <ul class="check-list mb-4">
+              <li><i class="fa-solid fa-circle-check"></i><span>تركيب ألواح العزل بإحكام.</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>تركيب وحدات التبخير والتكثيف.</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>معايرة الثرموستات وإذابة الثلج.</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>صيانة الأبواب والجوانات.</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>إصلاح الكمبروسرات وشحن الفريون.</span></li>
+            </ul>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="https://wa.me/966570506838?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%BA%D8%B1%D9%81%D8%A9%20%D8%AA%D8%A8%D8%B1%D9%8A%D8%AF%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="btn-shiny btn-wa">
+                <i class="fa-brands fa-whatsapp"></i> طلب خدمة غرف تبريد
+              </a>
+              <a href="tel:+966547327599" class="btn-shiny btn-copper">
+                <i class="fa-solid fa-phone-volume"></i> تحدث مع المهندس
+              </a>
             </div>
           </div>
 
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="cold">
-            <div class="gallery-card" data-idx="13" data-src="css/ph (4).jpg" data-title="تركيب مبخر غرفة تبريد تجارية" data-catlabel="غرف التبريد" data-desc="توصيل وفحص وحدة التبريد السقفية داخل مستودع تخزين مبرد للمواد الغذائية.">
-              <span class="gallery-cat-badge">غرف تبريد</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (4).jpg" alt="تركيب وحدة تبريد داخل مستودع مبرد في جدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">تجهيز غرفة تبريد تجارية</div></div>
+          <div class="col-lg-6 reveal">
+            <div class="layered-photo-stack">
+              <div class="floating-caption-chip">
+                <i class="fa-solid fa-snowflake text-info me-1"></i> تبريد وتجميد مستقر للمطاعم والمستودعات
+              </div>
+              <img src="css/ph (4).jpg" alt="تركيب وحدة مبخر داخل غرفة تبريد وتخزين مواد غذائية بجدة" class="layered-main-img" loading="lazy">
+              <img src="css/ph (11).jpg" alt="تمديد مواسير النحاس وفحص وحدة تبريد داخل غرفة تجميد بجدة" class="layered-sub-img" loading="lazy">
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="central">
-            <div class="gallery-card" data-idx="14" data-src="css/ph (5).jpg" data-title="صيانة تشيلرات وتكييف مركزي ساحلي" data-catlabel="مركزي ودولاب" data-desc="أعمال صيانة وفحص دقيق لأنظمة التكييف المركزي والتشيلرات فوق أسطح الأبراج الساحلية.">
-              <span class="gallery-cat-badge">مركزي</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (5).jpg" alt="صيانة أنظمة تكييف مركزي وتشيلر على أسطح جدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">تكييف مركزي وتشيلرات</div></div>
+    <!-- ============================================================
+         SECTION 13: 5-STEP WORK PROCESS (BG: ph (10).jpg)
+         ============================================================ -->
+    <section id="process" class="section-pad bg-photo-section parallax overlay-deep" style="background-image:url('css/ph (10).jpg');">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width:740px;">
+          <span class="section-kicker light"><i class="fa-solid fa-route"></i> آلية العمل الواضحة</span>
+          <h2 class="section-title text-white">خطوات الخدمة</h2>
+        </div>
+
+        <div class="row g-3 g-lg-4 justify-content-center">
+          <div class="col-md-6 col-lg reveal">
+            <div class="glossy-dark p-4 h-100">
+              <div class="step-number-badge">01</div>
+              <h3 class="h6 fw-bold mb-2">التواصل وتحديد الحي</h3>
+              <p class="small text-light opacity-80 mb-0">راسلنا واتساب أو اتصل وأخبرنا باسم حيك داخل جدة ونوع المكيف أو العطل الظاهر.</p>
             </div>
           </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="split">
-            <div class="gallery-card" data-idx="15" data-src="css/ph (6).jpg" data-title="إصلاح أعطال مكيف سبليت جداري" data-catlabel="مكيفات سبليت" data-desc="تشخيص دقيق للأعطال الكهربائية والميكانيكية داخل الوحدة الداخلية مع الحفاظ على نظافة المنزل.">
-              <span class="gallery-cat-badge">سبليت</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (6).jpg" alt="إصلاح وصيانة مكيف سبليت في غرفة معيشة بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">إصلاح وصيانة سبليت</div></div>
+          <div class="col-md-6 col-lg reveal">
+            <div class="glossy-dark p-4 h-100">
+              <div class="step-number-badge">02</div>
+              <h3 class="h6 fw-bold mb-2">المعاينة والفحص الفني</h3>
+              <p class="small text-light opacity-80 mb-0">يصل الفني بالأدوات المناسبة لإجراء فحص عملي دقيق وتحديد خطة العمل الأنسب.</p>
             </div>
           </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="split">
-            <div class="gallery-card" data-idx="16" data-src="css/ph (7).jpg" data-title="تنظيف وتعقيم ملفات مكيف سبليت" data-catlabel="مكيفات سبليت" data-desc="غسيل عميق للمبخر بالفرشاة والرذاذ الآمن داخل كيس تجميع المياه لمنع أي تسرب داخل الغرفة.">
-              <span class="gallery-cat-badge">سبليت</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (7).jpg" alt="تنظيف وتعقيم مكيف سبليت بكيس الحماية بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">تنظيف وتعقيم سبليت</div></div>
+          <div class="col-md-6 col-lg reveal">
+            <div class="glossy-dark p-4 h-100">
+              <div class="step-number-badge">03</div>
+              <h3 class="h6 fw-bold mb-2">التنفيذ بمعايير عالية</h3>
+              <p class="small text-light opacity-80 mb-0">تركيب أو صيانة متقنة مع حماية الأثاث والجدران واستخدام خامات عزل وتبريد معتمدة.</p>
             </div>
           </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="duct">
-            <div class="gallery-card" data-idx="17" data-src="css/ph (8).jpg" data-title="تأسيس وتركيب دكت مجلفن بفيلا" data-catlabel="دكت ومخفي" data-desc="تركيب شبكة مجاري هواء صاج مجلفن معلقة بمقاسات هندسية وتوزيع مثالي لمخارج الهواء.">
-              <span class="gallery-cat-badge">دكت ومخفي</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (8).jpg" alt="تركيب دكت صاج مجلفن لتكييف مخفي بفيلا بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">تركيب دكت مجلفن بفيلا</div></div>
+          <div class="col-md-6 col-lg reveal">
+            <div class="glossy-dark p-4 h-100">
+              <div class="step-number-badge">04</div>
+              <h3 class="h6 fw-bold mb-2">اختبار الأداء والفاكيوم</h3>
+              <p class="small text-light opacity-80 mb-0">قياس ضغط الفريون، شدة التيار، سلامة خط التصريف، وبرودة الهواء الخارجة من الوحدة.</p>
             </div>
           </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="central">
-            <div class="gallery-card" data-idx="18" data-src="css/ph (9).jpg" data-title="فحص ضغط الفريون لوحدة باكج" data-catlabel="مركزي ودولاب" data-desc="قياس الضغوط والتشخيص الكهربائي لوحدة تكييف مركزي باكج متصلة بمجاري الدكت على السطح.">
-              <span class="gallery-cat-badge">مركزي</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (9).jpg" alt="فحص وحدة تكييف باكج بالعدادات فوق السطح بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">فحص وحدة باكج مركزية</div></div>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="central">
-            <div class="gallery-card" data-idx="19" data-src="css/ph (10).jpg" data-title="برمجة وفحص لوحة تحكم تشيلر مركزي" data-catlabel="مركزي ودولاب" data-desc="تشغيل ومتابعة لوحة التحكم الرقمية لمنظومة تبريد وتشيلر صناعية متقدمة.">
-              <span class="gallery-cat-badge">مركزي</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (10).jpg" alt="فحص لوحة تحكم رقمية لنظام تكييف مركزي وتشيلر" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">لوحة تحكم تشيلر مركزي</div></div>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="cold">
-            <div class="gallery-card" data-idx="20" data-src="css/ph (11).jpg" data-title="تمديد نحاس لوحدة غرفة تبريد" data-catlabel="غرف التبريد" data-desc="تركيب مواسير النحاس ومضخة الفاكيوم لضمان تشغيل مستقر ودرجة برودة دقيقة لغرف التخزين.">
-              <span class="gallery-cat-badge">غرف تبريد</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (11).jpg" alt="تمديد نحاس وفحص فاكيوم داخل غرفة تبريد بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">نحاس وفاكيوم غرف التبريد</div></div>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="central">
-            <div class="gallery-card" data-idx="21" data-src="css/ph (12).jpg" data-title="غسيل وحدة خارجية بضغط ماء مدروس" data-catlabel="مركزي ودولاب" data-desc="إزالة الأتربة والأملاح العالقة بريش المكثف الخارجي لرفع كفاءة التبريد في أجواء جدة.">
-              <span class="gallery-cat-badge">صيانة خارجية</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (12).jpg" alt="غسيل الوحدة الخارجية للمكيف بالماء في حديقة فيلا بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">غسيل المكثف الخارجي</div></div>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="split">
-            <div class="gallery-card" data-idx="22" data-src="css/ph (13).jpg" data-title="فريق تركيب سبليت بمضخة الفاكيوم" data-catlabel="مكيفات سبليت" data-desc="عمل جماعي احترافي لتركيب وحدة سبليت مع تجهيز مضخة التفريغ وأغطية حماية الأرضية.">
-              <span class="gallery-cat-badge">سبليت</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (13).jpg" alt="فريق فني يركب مكيف سبليت مع مضخة فاكيوم بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">تركيب سبليت باحترافية</div></div>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3 gallery-item reveal" data-cat="central">
-            <div class="gallery-card" data-idx="23" data-src="css/ph (14).jpg" data-title="معايرة وشحن غاز الفريون بالعدادات" data-catlabel="مركزي ودولاب" data-desc="فحص ضغط السحب والطرد باستخدام عدادات المانيفولد الرقمية لضبط شحنة الفريون بدقة متناهية.">
-              <span class="gallery-cat-badge">شحن فريون</span>
-              <span class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-              <img src="css/ph (14).jpg" alt="عدادات قياس ضغط وشحن غاز الفريون للمكيفات بجدة" loading="lazy">
-              <div class="gallery-overlay"><div class="fw-bold small">قياس وشحن غاز الفريون</div></div>
+          <div class="col-md-6 col-lg reveal">
+            <div class="glossy-dark p-4 h-100">
+              <div class="step-number-badge">05</div>
+              <h3 class="h6 fw-bold mb-2">النظافة وتوجيهات العناية</h3>
+              <p class="small text-light opacity-80 mb-0">ترك المكان نظيفاً تماماً مع تقديم نصائح عملية للحفاظ على أداء مكيفك لأطول فترة.</p>
             </div>
           </div>
         </div>
@@ -3326,10 +2990,8 @@
         <div class="row align-items-center g-5">
           <div class="col-lg-6 reveal">
             <span class="section-kicker light"><i class="fa-solid fa-award"></i> جودة الخامات والمعايير الهندسية</span>
-            <h2 class="section-title text-white">لماذا يدوم شغل تركيب وصيانة مكيفات جدة في بيئة جدة القاسية؟</h2>
-            <p class="text-light opacity-90 mb-4" style="line-height:1.95;">
-              مدينة جدة تفرض تحديات مضاعفة على أجهزة التكييف بسبب الرطوبة الساحلية العالية، الغبار الموسمي، وارتفاع الحرارة لفترات طويلة. لذلك لا نعتمد على الحلول المؤقتة، بل نطبق تفاصيل فنية تصنع فرقاً حقيقياً في عمر الجهاز واستقرار البرودة:
-            </p>
+            <h2 class="section-title text-white">ليه شغلنا يدوم؟</h2>
+            <p class="text-light opacity-90 mb-4" style="line-height:1.95;">أجواء جدة صعبة على المكيفات، عشان كده نهتم بالتفاصيل:</p>
             <div class="d-flex flex-wrap gap-3">
               <a href="#contact" class="btn-shiny btn-copper"><i class="fa-solid fa-paper-plane"></i> اطلب معاينة فنية بجدة</a>
             </div>
@@ -3377,10 +3039,7 @@
       <div class="container">
         <div class="text-center mx-auto mb-4 reveal" style="max-width:790px;">
           <span class="section-kicker copper"><i class="fa-solid fa-map-location-dot"></i> نطاق الخدمة: داخل جدة فقط</span>
-          <h2 class="section-title">الأحياء التي نغطيها في مدينة جدة (21 حياً)</h2>
-          <p class="section-lead mx-auto">
-            نركز كامل فرقنا وإمكانياتنا داخل <strong>مدينة جدة فقط</strong> لضمان التزام أعلى وخدمة متقنة في كل حي. ابحث عن حيك أو اضغط عليه لإرسال طلب فوري عبر واتساب باسم الحي مباشرة!
-          </p>
+          <h2 class="section-title">الأحياء التي نغطيها</h2>
         </div>
 
         <!-- Instant Neighborhood Search Bar -->
@@ -3442,10 +3101,7 @@
       <div class="container">
         <div class="text-center mx-auto mb-5 reveal" style="max-width:760px;">
           <span class="section-kicker"><i class="fa-solid fa-newspaper"></i> المقالات والنصائح الهندسية</span>
-          <h2 class="section-title">دليلك الشامل للعناية بالمكيفات وغرف التبريد في أجواء جدة</h2>
-          <p class="section-lead mx-auto">
-            اضغط على أي مقال لفتح نافذة القراءة الكاملة والتعرف على أهم الإرشادات العملية لتقليل الأعطال وتحسين كفاءة التبريد في منزلك أو منشأتك.
-          </p>
+          <h2 class="section-title">مقالات ونصائح</h2>
         </div>
 
         <div class="row g-4">
@@ -3458,7 +3114,6 @@
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
                 <h3 class="h5 fw-bold mb-2">7 أخطاء شائعة عند تركيب مكيفات سبليت تدمر الكمبروسر في جدة</h3>
-                <p class="small text-muted mb-3 flex-grow-1">تعرف على سبب إهمال الفاكيوم، رداءة عزل النحاس، وميلان خط التصريف، وكيف تحمي جهازك من اليوم الأول.</p>
                 <span class="fw-bold" style="color:var(--primary);">اقرأ المقال كاملاً <i class="fa-solid fa-book-open ms-1"></i></span>
               </div>
             </article>
@@ -3473,7 +3128,6 @@
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
                 <h3 class="h5 fw-bold mb-2">كيف تحافظ على قوة تبريد مكيفك في صيف ورطوبة جدة؟</h3>
-                <p class="small text-muted mb-3 flex-grow-1">خطوات عملية لغسيل الفلاتر والملف الخارجي، وكيف تؤثر الأملاح الساحلية على كفاءة طرد الحرارة.</p>
                 <span class="fw-bold" style="color:var(--primary);">اقرأ المقال كاملاً <i class="fa-solid fa-book-open ms-1"></i></span>
               </div>
             </article>
@@ -3488,7 +3142,6 @@
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
                 <h3 class="h5 fw-bold mb-2">سبليت أم دكت مخفي؟ دليل الاختيار الهندسي للفلل والشقق في جدة</h3>
-                <p class="small text-muted mb-3 flex-grow-1">مقارنة واضحة بين توزيع الهواء، الديكور، متطلبات السقف المستعار، وسهولة الصيانة لكل نظام.</p>
                 <span class="fw-bold" style="color:var(--primary);">اقرأ المقال كاملاً <i class="fa-solid fa-book-open ms-1"></i></span>
               </div>
             </article>
@@ -3503,7 +3156,6 @@
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
                 <h3 class="h5 fw-bold mb-2">أهم إجراءات الوقاية من ارتفاع حرارة غرف التبريد والتجميد</h3>
-                <p class="small text-muted mb-3 flex-grow-1">كيف تفحص جوانات الأبواب، وحدة التكثيف، ودورة إذابة الثلج لحماية مخزونك الغذائي والدوائي.</p>
                 <span class="fw-bold" style="color:var(--primary);">اقرأ المقال كاملاً <i class="fa-solid fa-book-open ms-1"></i></span>
               </div>
             </article>
@@ -3518,7 +3170,6 @@
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
                 <h3 class="h5 fw-bold mb-2">هل ينقص الفريون تلقائياً؟ الحقيقة الكاملة عن تسريب وشحن الغاز</h3>
-                <p class="small text-muted mb-3 flex-grow-1">لماذا لا يجب شحن المكيف قبل كشف التسريب، وما الفرق بين R410A و R32 في الأداء والكفاءة.</p>
                 <span class="fw-bold" style="color:var(--primary);">اقرأ المقال كاملاً <i class="fa-solid fa-book-open ms-1"></i></span>
               </div>
             </article>
@@ -3533,129 +3184,9 @@
               </div>
               <div class="p-4 d-flex flex-column flex-grow-1">
                 <h3 class="h5 fw-bold mb-2">دليل الصيانة الوقائية لأنظمة التكييف المركزي والباكج في جدة</h3>
-                <p class="small text-muted mb-3 flex-grow-1">العناصر الأساسية التي يجب فحصها دورياً على الأسطح لضمان استقرار التبريد في المباني التجارية والفلل.</p>
                 <span class="fw-bold" style="color:var(--primary);">اقرأ المقال كاملاً <i class="fa-solid fa-book-open ms-1"></i></span>
               </div>
             </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 18: FAQ & AI SEARCH KNOWLEDGE HUB (BG: ph (9).jpg)
-         ============================================================ -->
-    <section id="faq" class="section-pad bg-photo-section parallax overlay-deep" style="background-image:url('css/ph (9).jpg');">
-      <div class="container">
-        <div class="row g-5 align-items-start">
-          <div class="col-lg-4 reveal">
-            <span class="section-kicker light"><i class="fa-solid fa-circle-question"></i> الأسئلة الشائعة</span>
-            <h2 class="section-title text-white">إجابات واضحة ومباشرة عن خدماتنا في جدة</h2>
-            <p class="text-light opacity-85 mb-4" style="line-height:1.9;">
-              جمعنا لك أهم الأسئلة التي يبحث عنها عملاء مدينة جدة حول تركيب وصيانة مكيفات السبليت والدكت والدولاب والمركزي وغرف التبريد مع إجابات فنية دقيقة وموثوقة.
-            </p>
-            <div class="glossy-dark p-4">
-              <div class="fw-bold mb-2" style="color:#8cf8f3;"><i class="fa-solid fa-headset me-1"></i> لم تجد سؤالك؟</div>
-              <p class="small text-light opacity-80 mb-3">فريقنا يرد على استفساراتك الفنية مباشرة عبر واتساب أو الهاتف داخل جدة.</p>
-              <a href="https://wa.me/966570506838" target="_blank" rel="noopener" class="btn-shiny btn-wa w-100 py-2">
-                <i class="fa-brands fa-whatsapp"></i> اسألنا الآن عبر واتساب
-              </a>
-            </div>
-          </div>
-
-          <div class="col-lg-8 reveal">
-            <div class="accordion accordion-glass" id="faqAccordion">
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">
-                    من هي تركيب وصيانة مكيفات جدة وما الخدمات التي تقدمها؟
-                  </button>
-                </h3>
-                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    <strong>تركيب وصيانة مكيفات جدة</strong> (سجل تجاري رقم 7055562131) هي شركة متخصصة في المملكة العربية السعودية تقدم جميع خدمات <strong>تركيب وصيانة مكيفات سبليت</strong>، و<strong>تركيب وصيانة مكيفات دكت مخفية</strong>، و<strong>تركيب وصيانة المكيفات الدولاب</strong>، وأنظمة <strong>التكييف المركزي والباكج</strong>، بالإضافة إلى <strong>تركيب وصيانة غرف التبريد والتجميد</strong> داخل مدينة جدة فقط.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
-                    هل تغطي الشركة مدناً أخرى أم داخل جدة فقط؟
-                  </button>
-                </h3>
-                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    خدماتنا مخصصة <strong>داخل مدينة جدة فقط</strong>، وذلك للتركيز الكامل على جودة التنفيذ وسرعة التجاوب والمتابعة الميدانية لأحياء جدة الـ21 المغطاة دون تشتيت.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
-                    ما هي أحياء جدة التي تصلها فرق تركيب وصيانة مكيفات جدة؟
-                  </button>
-                </h3>
-                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    نغطي بالكامل: حي الصفا، حي المروة، حي الحمراء، حي الشاطئ، حي السامر، حي النسيم، حي المحمدية، حي السلامة، حي الواحة، حي الخالدية، حي الروضة، حي الرويس، حي الشرفية، حي الأندلس، حي الرحاب، حي الزهراء، حي أبحر الشمالية، حي أبحر الجنوبية، حي البساتين، حي النزهة، وحي النهضة.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
-                    هل يتم استخدام كيس حماية أثناء غسيل مكيفات السبليت داخل المنزل؟
-                  </button>
-                </h3>
-                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    نعم بكل تأكيد. نستخدم أكياس غسيل مخصصة محكمة الإغلاق تُركب أسفل الوحدة الداخلية لتصريف مياه التنظيف مباشرة في دلو مخصص، مما يحافظ على نظافة الجدران والدهان والأثاث والأرضيات بالكامل.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
-                    ما أهمية عمل فاكيوم (تفريغ الهواء) عند تركيب مكيف سبليت أو دكت؟
-                  </button>
-                </h3>
-                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    عملية الفاكيوم ضرورية لإزالة الهواء وبخار الرطوبة من داخل مواسير النحاس قبل إطلاق الفريون؛ لأن وجود الرطوبة في بيئة جدة الساحلية يتسبب في تفاعلات ضارة بزيت الكمبروسر ويضعف البرودة ويقلل عمر الجهاز بشكل كبير.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
-                    هل تتعاملون مع صيانة وتركيب غرف التبريد والتجميد للمطاعم والمستودعات؟
-                  </button>
-                </h3>
-                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    نعم، لدينا فريق فني متخصص في تجميع وصيانة غرف التبريد والتجميد (ألواح ساندوتش بانل، وحدات التكثيف والتبخير، الثرموستات الرقمية، أنظمة إذابة الثلج، والكشف عن تسريب الفريون) داخل جميع أحياء جدة.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
-                    كيف أتواصل مباشرة مع تركيب وصيانة مكيفات جدة لطلب خدمة؟
-                  </button>
-                </h3>
-                <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    التواصل يتم بسهولة عبر واتساب على الرقم <strong dir="ltr">0570506838</strong> أو الاتصال الهاتفي المباشر على الرقم <strong dir="ltr">0547327599</strong> أو من خلال تعبئة نموذج الطلب في القسم التالي من هذه الصفحة.
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -3668,10 +3199,7 @@
       <div class="container">
         <div class="text-center mx-auto mb-5 reveal" style="max-width:740px;">
           <span class="section-kicker"><i class="fa-solid fa-envelope-open-text"></i> تواصل معنا داخل جدة</span>
-          <h2 class="section-title">اطلب خدمة تركيب أو صيانة الآن بخطوة واحدة</h2>
-          <p class="section-lead mx-auto">
-            املأ بياناتك وسيتم تجهيز رسالتك وإرسالها مباشرة إلى واتساب فريق <strong>تركيب وصيانة مكيفات جدة</strong> لتنسيق طلبك بأسرع وقت داخل أحياء جدة.
-          </p>
+          <h2 class="section-title">اطلب الخدمة الآن</h2>
         </div>
 
         <div class="row g-4 align-items-stretch">
@@ -3680,9 +3208,7 @@
               <div>
                 <span class="jeddah-only-pill mb-3"><i class="fa-solid fa-location-dot"></i> خدمة داخل مدينة جدة فقط</span>
                 <h3 class="h4 fw-bold text-white mb-3">بيانات التواصل المباشر</h3>
-                <p class="text-light opacity-85 mb-4" style="line-height:1.9;">
-                  سواء كنت تحتاج تركيب مكيف سبليت جديد، صيانة دكت مخفي، إصلاح مكيف دولاب أو مركزي، أو تجهيز وصيانة غرفة تبريد وتجميد داخل جدة — يسعدنا خدمتك عبر القنوات التالية:
-                </p>
+                <p class="text-light opacity-85 mb-4" style="line-height:1.9;">تواصل معنا من القنوات التالية:</p>
 
                 <a href="https://wa.me/966570506838" target="_blank" rel="noopener" class="d-flex align-items-center gap-3 p-3 rounded-4 mb-3 text-decoration-none text-white" style="background:rgba(34,197,94,0.16);border:1px solid rgba(34,197,94,0.42);">
                   <span class="rounded-circle d-grid flex-shrink-0" style="width:48px;height:48px;place-items:center;background:#22c55e;font-size:1.35rem;">
@@ -3818,9 +3344,7 @@
               <small style="color:#8cf8f3;">الرقم الوطني الموحد: 7055562131</small>
             </div>
           </div>
-          <p class="small" style="color:#b7d7d9; line-height:1.95;">
-            متخصصون في تركيب وصيانة مكيفات سبليت ودكت ودولاب ومكيفات مركزية وغرف التبريد والتجميد <strong>داخل مدينة جدة فقط</strong>، بمعايير هندسية متقنة وخامات ملائمة للأجواء الساحلية.
-          </p>
+          <p class="small" style="color:#b7d7d9; line-height:1.95;">تركيب وصيانة المكيفات وغرف التبريد داخل جدة.</p>
           <div class="d-flex flex-wrap gap-2 mt-3">
             <a href="https://wa.me/966570506838" target="_blank" rel="noopener" class="btn-shiny btn-wa py-2 px-3" style="font-size:0.84rem;">
               <i class="fa-brands fa-whatsapp"></i> <span dir="ltr">0570506838</span>
@@ -3836,11 +3360,9 @@
           <h4 class="footer-heading">روابط سريعة</h4>
           <ul class="list-unstyled mb-0">
             <li><a href="#hero" class="footer-link"><i class="fa-solid fa-angle-left"></i> الرئيسية</a></li>
+            <li><a href="#portfolio" class="footer-link"><i class="fa-solid fa-angle-left"></i> أعمالنا</a></li>
             <li><a href="#about" class="footer-link"><i class="fa-solid fa-angle-left"></i> عن الشركة</a></li>
             <li><a href="#services" class="footer-link"><i class="fa-solid fa-angle-left"></i> خدماتنا</a></li>
-            <li><a href="#diagnostics" class="footer-link"><i class="fa-solid fa-angle-left"></i> تشخيص الأعطال</a></li>
-            <li><a href="#calculator" class="footer-link"><i class="fa-solid fa-angle-left"></i> حاسبة القدرة</a></li>
-            <li><a href="#portfolio" class="footer-link"><i class="fa-solid fa-angle-left"></i> معرض الأعمال</a></li>
             <li><a href="#articles" class="footer-link"><i class="fa-solid fa-angle-left"></i> المقالات</a></li>
             <li><a href="#contact" class="footer-link"><i class="fa-solid fa-angle-left"></i> طلب خدمة</a></li>
           </ul>
@@ -4114,178 +3636,6 @@
       if (btnTempUp) btnTempUp.addEventListener('click', () => { if (acTemp < 26) { acTemp++; acOn = true; updateAcUi(); } });
       if (btnFanSpeed) btnFanSpeed.addEventListener('click', () => { acSpeedIdx = (acSpeedIdx + 1) % acSpeeds.length; acOn = true; updateAcUi(); });
       if (btnSwing) btnSwing.addEventListener('click', () => { acSwing = !acSwing; updateAcUi(); });
-
-      // 6. Interactive Diagnostic Helper (Section 7)
-      const diagData = {
-        weak: {
-          severity: 'أولوية الفحص: متوسطة إلى عالية',
-          title: 'ضعف التبريد أو خروج هواء فاتر',
-          desc: 'في مناخ جدة الحار يُعد ضعف التبريد من أكثر الشكاوى شيوعاً، وغالباً ينتج عن تراكم الغبار على الوحدة الخارجية أو نقص غاز الفريون أو ضعف مكثف التشغيل (الكباستور).',
-          causes: [
-            'اتساخ فلاتر الهواء الداخلية أو ملفات المكثف الخارجي.',
-            'نقص شحنة الفريون بسبب تسريب دقيق في وصلات النحاس.',
-            'ضعف الكباستور مما يمنع الكمبروسر من الإقلاع الكامل.'
-          ],
-          tip: 'تأكد من ضبط الريموت على وضع Cool (علامة الثلج) ودرجة حرارة بين 20 و22°C، وأوقف الجهاز مؤقتاً إن لاحظت سخونة زائدة بالخارج.'
-        },
-        leak: {
-          severity: 'أولوية الفحص: عالية (لحماية الجدار)',
-          title: 'تنقيط أو نزول مياه من الوحدة الداخلية',
-          desc: 'ارتفاع نسبة الرطوبة في جدة يزيد من كمية المياه المتكثفة داخل المكيف، وأي انسداد بسيط أو خلل في ميلان المكيف يظهر فوراً على شكل تنقيط داخل الغرفة.',
-          causes: [
-            'انسداد خرطوم أو مجرى التصريف بسبب الأتربة والرواسب.',
-            'عدم استواء أو ميلان الوحدة الداخلية بالاتجاه الصحيح.',
-            'تكون ثلج على المبخر ثم ذوبانه فجأة داخل الحوض.'
-          ],
-          tip: 'أوقف تشغيل المكيف وضع قطعة قماش أو إناء أسفل مكان التنقيط حتى يصل الفني لتسليك الخط وفحص الميزان.'
-        },
-        noise: {
-          severity: 'أولوية الفحص: متوسطة',
-          title: 'صوت مزعج أو اهتزاز غير طبيعي',
-          desc: 'قد يصدر الصوت من المروحة الداخلية أو ريشة التوزيع أو تثبيت الوحدة الخارجية أو رمان البلي في المكيفات المركزية والدكت.',
-          causes: [
-            'تراكم أتربة متكتلة على مروحة البلاور يخل بتوازنها.',
-            'ارتخاء مسامير التثبيت أو تلف الجلب المطاطية الماصة للاهتزاز.',
-            'ملامسة مواسير النحاس لهيكل الوحدة أو الجدار.'
-          ],
-          tip: 'حاول تحديد إن كان الصوت من الداخل أم الخارج لإخبار الفني مباشرة عند التواصل.'
-        },
-        smell: {
-          severity: 'أولوية الفحص: متوسطة (للصحة وجودة الهواء)',
-          title: 'رائحة رطوبة أو عفونة عند التشغيل',
-          desc: 'تظهر الروائح بسبب تجمع المياه الراكدة داخل حوض الصرف ونمو البكتيريا والفطريات على زعانف المبخر الرطبة.',
-          causes: [
-            'حاجة الوحدة الداخلية لغسيل عميق وتعقيم آمن.',
-            'ركود المياه في خط الصرف بسبب ضعف الميلان أو الانسداد الجزئي.',
-            'سحب روائح خارجية عبر فواصل غير معزولة في فتحات الدكت.'
-          ],
-          tip: 'تشغيل وضع المروحة فقط لدقائق قبل إطفاء المكيف يساعد على تجفيف الرطوبة وتخفيف الرائحة مؤقتاً.'
-        },
-        ice: {
-          severity: 'أولوية الفحص: عالية (لحماية الضاغط)',
-          title: 'تكون ثلج على مواسير النحاس أو المبخر',
-          desc: 'تراكم الثلج علامة واضحة على خلل في تدفق الهواء أو نقص ضغط غاز التبريد، واستمرار التشغيل قد يضر بالكمبروسر.',
-          causes: [
-            'نقص غاز الفريون نتيجة تسريب في الدائرة.',
-            'انسداد شديد في الفلاتر يمنع مرور الهواء الدافئ على الملف.',
-            'تعطل أو ضعف مروحة الوحدة الداخلية أو حساس التجمد.'
-          ],
-          tip: 'أطفئ المكيف فوراً واترك الثلج يذوب تماماً قبل أي فحص، وتواصل مع الفني لكشف السبب الأساسي.'
-        },
-        off: {
-          severity: 'أولوية الفحص: عاجلة (سلامة كهربائية)',
-          title: 'المكيف لا يعمل أو يفصل القاطع الكهربائي',
-          desc: 'عند توقف الجهاز تماماً أو فصل القاطع فور التشغيل يُنصح بعدم تكرار إعادة التشغيل حتى لا تتفاقم المشكلة في اللوحة أو الكمبروسر.',
-          causes: [
-            'تلف الكباستور أو الكونتاكتور أو كارت التحكم الإلكتروني.',
-            'قصر كهربائي في كابل التغذية أو ملفات الضاغط.',
-            'خلل في القاطع الكهربائي أو ارتفاع الأمبير عن الحد المسموح.'
-          ],
-          tip: 'افصل القاطع تماماً حفاظاً على سلامتك وسلامة التمديدات الكهربائية لحين فحص الفني.'
-        }
-      };
-
-      const symptomBtns = document.querySelectorAll('.symptom-btn');
-      const diagSeverity = document.getElementById('diagSeverity');
-      const diagTitle = document.getElementById('diagTitle');
-      const diagDesc = document.getElementById('diagDesc');
-      const diagCauses = document.getElementById('diagCauses');
-      const diagTip = document.getElementById('diagTip');
-      const diagWaBtn = document.getElementById('diagWaBtn');
-
-      function renderDiagnostic(key) {
-        const d = diagData[key];
-        if (!d) return;
-        diagSeverity.textContent = d.severity;
-        diagTitle.textContent = d.title;
-        diagDesc.textContent = d.desc;
-        diagTip.textContent = d.tip;
-        diagCauses.innerHTML = d.causes.map(c =>
-          `<li><i class="fa-solid fa-triangle-exclamation text-warning"></i><span>${c}</span></li>`
-        ).join('');
-        const msg = `السلام عليكم، أحتاج صيانة مكيف في جدة. العَرَض الملاحظ: ${d.title}`;
-        diagWaBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
-      }
-      renderDiagnostic('weak');
-
-      symptomBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          symptomBtns.forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          renderDiagnostic(btn.dataset.symptom);
-        });
-      });
-
-      // 7. Interactive Cooling Capacity (BTU / Ton) Calculator (Section 12)
-      const calcArea = document.getElementById('calcArea');
-      const calcAreaDisplay = document.getElementById('calcAreaDisplay');
-      const calcSpaceType = document.getElementById('calcSpaceType');
-      const calcSun = document.getElementById('calcSun');
-      const calcCeiling = document.getElementById('calcCeiling');
-      const calcPref = document.getElementById('calcPref');
-      const calcBtuResult = document.getElementById('calcBtuResult');
-      const calcTonResult = document.getElementById('calcTonResult');
-      const calcSystemType = document.getElementById('calcSystemType');
-      const calcNote = document.getElementById('calcNote');
-      const calcWaBtn = document.getElementById('calcWaBtn');
-
-      function updateCalc() {
-        if (!calcArea) return;
-        const area = parseFloat(calcArea.value);
-        calcAreaDisplay.textContent = area;
-
-        // Jeddah-adjusted BTU/m² baseline (~850 BTU/m² for coastal heat & humidity)
-        let factor = 850;
-        const type = calcSpaceType.value;
-        if (type === 'bedroom') factor = 780;
-        if (type === 'living') factor = 880;
-        if (type === 'majlis') factor = 960;
-        if (type === 'office') factor = 920;
-        if (type === 'shop') factor = 1050;
-
-        if (calcSun.value === 'low') factor *= 0.92;
-        if (calcSun.value === 'high') factor *= 1.18;
-
-        if (calcCeiling.value === 'high') factor *= 1.15;
-        if (calcCeiling.value === 'double') factor *= 1.38;
-
-        const rawBtu = area * factor;
-        const roundedBtu = Math.ceil(rawBtu / 6000) * 6000;
-        const tons = (roundedBtu / 12000).toFixed(1).replace('.0', '');
-
-        calcBtuResult.textContent = roundedBtu.toLocaleString('en-US') + ' BTU';
-        calcTonResult.textContent = `يعادل تقريباً ${tons} طن تبريد`;
-
-        let sysText = '';
-        let noteText = '';
-        const pref = calcPref.value;
-
-        if (pref === 'hidden' || (pref === 'any' && roundedBtu >= 36000 && roundedBtu <= 60000 && (type === 'living' || type === 'majlis' || type === 'office'))) {
-          sysText = `تكييف دكت كونسيلد مخفي (${tons} طن)`;
-          noteText = 'خيار مثالي للفخامة المعمارية والهدوء وتوزيع الهواء المتوازن عبر فتحات لينير جريل داخل الجبس بورد في أحياء جدة.';
-        } else if (pref === 'heavy' || roundedBtu > 60000 || (type === 'shop' && roundedBtu >= 48000)) {
-          sysText = roundedBtu > 60000 ? `نظام تكييف مركزي / وحدات متعددة (${tons} طن)` : `مكيف دولاب (فري ستاند) (${tons} طن)`;
-          noteText = 'المساحات الواسعة والمفتوحة تحتاج دفع هواء قوي ومستمر؛ نوصي بالمعاينة الهندسية لتحديد عدد الوحدات ومسار التمديدات.';
-        } else if (roundedBtu <= 30000) {
-          sysText = `مكيف سبليت جداري إنفيرتر (${roundedBtu.toLocaleString('en-US')} وحدة)`;
-          noteText = 'مناسب جداً للمساحات السكنية والمكتبية المتوسطة، مع أهمية عمل فاكيوم وعزل نحاس مقاوم لرطوبة وحرارة جدة.';
-        } else {
-          sysText = `وحدتان سبليت أو دكت مخفي (${tons} طن إجمالي)`;
-          noteText = 'توزيع القدرة على وحدتين أو نظام دكت مخفي يضمن برودة متساوية في جميع أرجاء المكان ويقلل الحمل الكهربائي.';
-        }
-
-        calcSystemType.textContent = sysText;
-        calcNote.textContent = noteText;
-
-        const msg = `السلام عليكم، استخدمت حاسبة القدرة في الموقع:\n- المساحة: ${area} م²\n- القدرة المقترحة: ${roundedBtu.toLocaleString('en-US')} BTU (${tons} طن)\n- النظام المقترح: ${sysText}\nأرغب في استشارة أو معاينة داخل جدة.`;
-        calcWaBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
-      }
-
-      [calcArea, calcSpaceType, calcSun, calcCeiling, calcPref].forEach(el => {
-        if (el) el.addEventListener('input', updateCalc);
-        if (el) el.addEventListener('change', updateCalc);
-      });
-      updateCalc();
 
       // 8. Portfolio Filtering & Lightbox (All 24 images)
       const filterBtns = document.querySelectorAll('#portfolioFilters .filter-pill-btn');
